@@ -3,24 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>今日要聞｜2026年11月29日｜六區日報 · datavis</title>
+<title>今日要聞｜2026年11月29日｜七區日報</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-
 :root {
-  --bg: #F5F2E8;
-  --ink: #1B263B;
-  --ink-soft: #3A4558;
-  --muted: #6B7280;
-  --line: #D9D4C8;
-  --orange: #F06428;
-  --navy: #1B263B;
-  --gray: #A8ADB8;
-  --gray-light: #C8CDD6;
-  --card: #FFFCF5;
-  --max: 880px;
+  --bg: #ffffff;
+  --ink: #111111;
+  --ink-soft: #222222;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --line-strong: #111111;
+  --accent: #0057b8;
+  --card: #ffffff;
+  --wash: #f6f6f6;
+  --max: 1080px;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -28,407 +26,407 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: "Noto Sans TC", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: "Noto Sans TC", "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
 a { color: var(--ink); }
-a:hover { color: var(--orange); }
-.wrapper {
+a:hover { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+
+.page {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 2.5rem 1.25rem 4rem;
+  padding: 0 1.15rem 3.5rem;
 }
-.header {
-  margin-bottom: 1.75rem;
-  padding-bottom: 1.4rem;
-  border-bottom: 1px solid var(--line);
+
+.masthead {
+  padding: 1.15rem 0 0;
 }
-.kicker {
-  margin: 0 0 0.85rem;
-  color: var(--orange);
-  font-size: 0.8rem;
+.brand-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.16em;
+  color: var(--accent);
 }
-.header h1 {
-  margin: 0 0 0.55rem;
-  font-size: clamp(1.85rem, 5vw, 2.45rem);
+.masthead-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 3px solid var(--line-strong);
+}
+.masthead h1 {
+  margin: 0;
+  font-family: "Noto Sans TC", "Barlow Condensed", sans-serif;
+  font-size: clamp(2.15rem, 6.4vw, 3.6rem);
   font-weight: 900;
-  line-height: 1.25;
-  letter-spacing: -0.02em;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  color: #000;
 }
 .date-line {
-  margin: 0 0 1rem;
-  font-family: "Inter", "Noto Sans TC", sans-serif;
-  font-size: 0.88rem;
+  margin: 0;
+  max-width: 22rem;
+  text-align: right;
+  font-size: 0.78rem;
   font-weight: 600;
+  line-height: 1.5;
   color: var(--ink-soft);
 }
-.deck {
-  margin: 0 0 1.15rem;
-  color: var(--muted);
-  font-size: 0.98rem;
-  line-height: 1.7;
+@media (max-width: 640px) {
+  .masthead-row { flex-direction: column; align-items: flex-start; }
+  .date-line { text-align: left; max-width: none; }
 }
-.zone-chips {
+
+.section-nav {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 0 0 1.1rem;
+  flex-wrap: nowrap;
+  gap: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  border-bottom: 1px solid var(--line-strong);
+  margin: 0 -1.15rem;
+  padding: 0 1.15rem;
 }
-.zone-chips span,
-.zone-chips a {
+.section-nav a {
+  flex: 0 0 auto;
   display: inline-block;
-  padding: 0.28rem 0.65rem;
-  border-radius: 999px;
-  background: var(--card);
-  border: 1px solid var(--line);
-  font-family: "Inter", "Noto Sans TC", sans-serif;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--ink-soft);
-  text-decoration: none;
-}
-.zone-chips a:hover { color: var(--orange); }
-.topnav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 0;
-  align-items: center;
+  padding: 0.7rem 0.85rem;
   font-size: 0.82rem;
-}
-.topnav a {
-  color: var(--ink-soft);
+  font-weight: 700;
+  letter-spacing: 0.02em;
   text-decoration: none;
-  padding: 0.15rem 0.55rem;
-  border-right: 1px solid var(--line);
+  color: var(--ink);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  white-space: nowrap;
 }
-.topnav a:last-child { border-right: none; }
-.topnav a:hover { color: var(--orange); }
+.section-nav a:hover,
+.section-nav a:focus-visible {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.deck {
+  margin: 1.15rem 0 0.4rem;
+  padding: 0.9rem 0 1.2rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
 
 .zone {
-  padding: 2.2rem 0;
+  padding: 2.1rem 0 1.7rem;
   border-bottom: 1px solid var(--line);
 }
 .zone:last-of-type { border-bottom: none; }
 .section-head {
   display: flex;
-  gap: 0.85rem;
-  align-items: baseline;
-  margin-bottom: 0.45rem;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 0.35rem;
 }
-.section-no {
-  color: var(--orange);
-  font-family: "Inter", "Noto Sans TC", sans-serif;
+.section-kicker {
+  margin: 0 0 0.28rem;
+  font-size: 0.72rem;
   font-weight: 800;
-  font-size: 1.05rem;
-  letter-spacing: 0.02em;
-  flex-shrink: 0;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 .section-head h2 {
   margin: 0;
-  font-size: clamp(1.2rem, 3.2vw, 1.5rem);
-  font-weight: 800;
-  line-height: 1.35;
+  padding-bottom: 0.35rem;
+  border-bottom: 3px solid var(--line-strong);
+  font-size: clamp(1.45rem, 3.4vw, 1.9rem);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
 }
 .zone-sub {
-  margin: 0 0 1.15rem 2.1rem;
-  font-size: 0.82rem;
+  margin: 0.55rem 0 1.15rem;
+  font-size: 0.8rem;
   color: var(--muted);
-}
-
-.hero-strip {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.85rem;
-  margin: 0 0 1.15rem;
-}
-@media (max-width: 560px) {
-  .hero-strip { grid-template-columns: 1fr; }
-}
-.stat-card {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 1.1rem 1.15rem 1.15rem;
-}
-.stat-card .label {
-  margin: 0 0 0.35rem;
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--muted);
-  letter-spacing: 0.02em;
-}
-.stat-card .num {
-  margin: 0;
-  font-family: "Inter", sans-serif;
-  font-size: clamp(2.1rem, 6vw, 2.9rem);
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1;
-  color: var(--ink);
-}
-.stat-card .num small {
-  font-size: 0.95rem;
-  font-weight: 700;
-  margin-left: 0.15rem;
-  letter-spacing: 0;
-}
-.stat-card .hint {
-  margin: 0.45rem 0 0;
-  font-size: 0.82rem;
-  color: var(--ink-soft);
-  line-height: 1.45;
-}
-
-figure.hero {
-  margin: 0 0 1.15rem;
-}
-figure.hero img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 420px;
-  object-fit: cover;
-  border-radius: 10px;
-  background: var(--line);
-}
-figcaption {
-  margin-top: 0.45rem;
-  font-size: 0.78rem;
-  color: var(--muted);
-  line-height: 1.45;
 }
 
 .feature {
-  margin: 0 0 1.4rem;
-  padding: 1.2rem 1.15rem 1.3rem;
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 12px;
+  margin: 0 0 1.5rem;
 }
 .feature .fkicker {
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.4rem;
   font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: var(--orange);
-}
-.feature h3 {
-  margin: 0 0 0.85rem;
-  font-size: 1.18rem;
   font-weight: 800;
-  line-height: 1.35;
-  padding-bottom: 0.55rem;
-  border-bottom: 1px solid var(--line);
+  letter-spacing: 0.14em;
+  color: var(--accent);
 }
-.feature p {
-  margin: 0 0 0.85rem;
-  font-size: 0.95rem;
+.feature > h3 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.28rem, 3vw, 1.7rem);
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+/* Carousel */
+.carousel {
+  position: relative;
+}
+.carousel-viewport {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.carousel-viewport::-webkit-scrollbar { display: none; }
+.carousel-track {
+  display: flex;
+  gap: 1rem;
+  padding-bottom: 0.15rem;
+}
+.carousel-slide {
+  flex: 0 0 calc(86% - 0.5rem);
+  scroll-snap-align: start;
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+@media (max-width: 700px) {
+  .carousel-slide { flex-basis: 100%; }
+}
+.ext-feature { padding: 0 0 1.05rem; }
+.ext-feature figure {
+  margin: 0 0 0.75rem;
+}
+.ext-feature figure img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: var(--wash);
+}
+.ext-feature figcaption {
+  margin: 0.45rem 0.95rem 0;
+  font-size: 0.75rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.ext-kicker {
+  margin: 0 0.95rem 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+.ext-feature h4 {
+  margin: 0 0.95rem 0.55rem;
+  font-size: 1.18rem;
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+.ext-feature h4 a { text-decoration: none; }
+.ext-feature > p:not(.meta):not(.ext-kicker) {
+  margin: 0 0.95rem 0.75rem;
+  font-size: 0.92rem;
   line-height: 1.75;
   color: var(--ink-soft);
 }
-.feature p:last-child { margin-bottom: 0; }
+.ext-feature .meta { margin: 0 0.95rem; }
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+}
+.carousel-btn {
+  width: 2.15rem;
+  height: 2.15rem;
+  border: 1px solid var(--line-strong);
+  background: #fff;
+  color: var(--ink);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.carousel-btn:hover:not(:disabled) {
+  background: var(--ink);
+  color: #fff;
+}
+.carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.carousel-dots {
+  display: flex;
+  gap: 0.35rem;
+  margin: 0 0.35rem;
+}
+.carousel-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #c8c8c8;
+  cursor: pointer;
+}
+.carousel-dot[aria-current="true"] { background: var(--accent); }
 
 .items-label {
-  margin: 0 0 0.65rem;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  margin: 0 0 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
   color: var(--muted);
 }
 .items-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0 1.1rem;
+  gap: 0 1.4rem;
 }
-@media (max-width: 640px) {
+@media (max-width: 700px) {
   .items-grid { grid-template-columns: 1fr; }
 }
 .story {
-  padding: 0.85rem 0;
+  padding: 0.95rem 0;
   border-top: 1px solid var(--line);
 }
 .story.lead {
   grid-column: 1 / -1;
-  border-top: 2px solid var(--ink);
-  padding-top: 1rem;
+  border-top: 2px solid var(--line-strong);
+  padding-top: 1.05rem;
 }
 .story h3 {
   margin: 0 0 0.35rem;
-  font-size: 0.98rem;
+  font-size: 1.02rem;
   font-weight: 800;
   line-height: 1.35;
+  letter-spacing: -0.02em;
 }
-.story.lead h3 { font-size: 1.12rem; }
+.story.lead h3 { font-size: 1.22rem; }
 .story h3 a { text-decoration: none; }
-.story h3 a:hover { color: var(--orange); }
 .story .dek {
   margin: 0 0 0.4rem;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   color: var(--ink-soft);
-  line-height: 1.55;
+  line-height: 1.6;
 }
 .meta {
   margin: 0;
   font-size: 0.75rem;
   color: var(--muted);
+  line-height: 1.5;
 }
 .outlet { font-weight: 700; color: var(--ink-soft); }
 .lean {
   display: inline-block;
-  margin-left: 0.35rem;
-  padding: 0.05rem 0.4rem;
+  margin-left: 0.3rem;
+  padding: 0.02rem 0.35rem;
   border: 1px solid var(--line);
-  border-radius: 999px;
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   font-weight: 700;
-  color: var(--orange);
-  background: var(--card);
+  color: var(--muted);
+  background: var(--wash);
 }
 .src { margin-left: 0.15rem; color: var(--ink-soft); }
-.src:hover { color: var(--orange); }
+.src:hover { color: var(--accent); }
 .story-thumb {
   float: right;
-  width: 96px;
-  margin: 0 0 0.4rem 0.65rem;
-  border-radius: 8px;
+  width: 140px;
+  margin: 0 0 0.45rem 0.85rem;
   overflow: hidden;
+  background: var(--wash);
 }
+.story.lead .story-thumb { width: 200px; }
 .story-thumb img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 96px;
+  object-fit: cover;
+}
+.story.lead .story-thumb img { height: 120px; }
+@media (max-width: 560px) {
+  .story-thumb { width: 96px; }
+  .story.lead .story-thumb { width: 120px; }
+  .story-thumb img, .story.lead .story-thumb img { height: 72px; }
 }
 .story::after { content: ""; display: table; clear: both; }
 
 .site-foot {
-  margin-top: 2.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
+  margin-top: 2rem;
+  padding: 1.25rem 0 0.4rem;
+  border-top: 3px solid var(--line-strong);
   font-size: 0.75rem;
   color: var(--muted);
-  text-align: center;
-  line-height: 1.6;
+  text-align: left;
+  line-height: 1.65;
 }
 
-.reveal-media {
-  opacity: 0;
-  transform: translateY(14px);
-  transition: opacity 0.5s ease, transform 0.5s ease;
-}
-.reveal-media.is-in {
-  opacity: 1;
-  transform: none;
-}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal-media {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
+  .carousel-viewport { scroll-behavior: auto; }
 }
-
-
-
-/* 六區專題：兩則外部專題並置（沿用卡片、分隔線、字級與色票，不另造視覺皮） */
-.feature-sources {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.85rem;
-}
-@media (max-width: 640px) {
-  .feature-sources { grid-template-columns: 1fr; }
-}
-.ext-feature {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 0.95rem 0.95rem 1.05rem;
-}
-.ext-kicker {
-  margin: 0 0 0.45rem;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: var(--orange);
-}
-.ext-feature h4 {
-  margin: 0 0 0.55rem;
-  font-size: 1.02rem;
-  font-weight: 800;
-  line-height: 1.35;
-}
-.ext-feature h4 a { text-decoration: none; }
-.ext-feature h4 a:hover { color: var(--orange); }
-.feature-sources figure.hero {
-  margin: 0 0 0.75rem;
-}
-.feature-sources figure.hero img {
-  width: 100%;
-  height: 200px;
-  max-height: none;
-  object-fit: cover;
-}
-
 </style>
 </head>
 <body>
-<main class="wrapper">
-  <header class="header">
-    <p class="kicker">今日要聞／六區日報 · datavis</p>
-    <h1>今日要聞</h1>
-    <p class="date-line">2026年11月29日星期日　書面繁中　截稿香港時間約 16:20</p>
-    <p class="deck">今日六線：美國時政看中期過後的分治硬碰，調查指令與 12 月 11 日撥款期限同步升溫；美國金融是聯合富達被關閉，為 2024 年以來最大倒閉；港聞是屯門工廈棚網火，當局初步相信與煙頭有關；英歐重置卡在學費，首相稱不經公投再加入「不可想像」；國際社會是內塔尼亞胡提出由艾森科特先任總理。英超只報已完場賽果與尚未開賽的星期日對陣。截稿香港時間約下午 4 時 20 分，西班牙大選與以色列會談均未有結果。</p>
-    <nav class="zone-chips" aria-label="六區導覽">
+<div class="page">
+  <header class="masthead">
+    <p class="brand-kicker">今日要聞／七區日報</p>
+    <div class="masthead-row">
+      <h1>今日要聞</h1>
+      <p class="date-line">2026年11月29日星期日　書面繁中<br>六區截稿香港時間約 16:20<br>全球熱門區於約 22:40 補入</p>
+    </div>
+    <nav class="section-nav" aria-label="七區導覽">
       <a href="#zone-us-politics">美國時政</a>
       <a href="#zone-us-finance">美國金融</a>
       <a href="#zone-hk">港聞</a>
       <a href="#zone-uk-eu">英國＋歐洲</a>
       <a href="#zone-intl-soc">國際社會</a>
+      <a href="#zone-world-hot">全球熱門</a>
       <a href="#zone-epl">體育英超</a>
     </nav>
   </header>
-
+<main>
+  <p class="deck">今日七線：美國時政看中期過後的分治硬碰，調查指令與 12 月 11 日撥款期限同步升溫；美國金融是聯合富達被關閉，為 2024 年以來最大倒閉；港聞是屯門工廈棚網火，當局初步相信與煙頭有關；英歐重置卡在學費，首相稱不經公投再加入「不可想像」；國際社會是內塔尼亞胡提出由艾森科特先任總理。全球熱門補入台灣地方選舉與核電公投、烏俄空襲等五則當日要聞、且未見於其他各區的新聞。英超只報已完場賽果與尚未開賽的星期日對陣。前六區截稿香港時間約下午 4 時 20 分，西班牙大選與以色列會談均未有結果；全球熱門區截稿約晚上 10 時 40 分。</p>
 <section class="zone" id="zone-us-politics">
 <div class="section-head">
-<span class="section-no">01</span>
+<p class="section-kicker">US Politics</p>
 <h2>美國時政</h2>
 </div>
 <p class="zone-sub">US Politics · 專題＋5則</p>
-<div class="hero-strip">
-<div class="stat-card">
-<p class="label">臨時撥款到期</p>
-<p class="num">12<small>月11日</small></p>
-<p class="hint">臨時撥款到期</p>
-</div>
-<div class="stat-card">
-<p class="label">特朗普指示司法部調查</p>
-<p class="num">11<small>月7日</small></p>
-<p class="hint">特朗普指示司法部調查</p>
-</div>
-</div>
 <aside class="feature">
-<p class="fkicker">美國時政專題 · 兩則外部專題</p>
+<p class="fkicker">美國時政專題</p>
 <h3>中期大勝後分治硬碰——特朗普指令司法部查民主黨「彈劾威脅」；新國會多數與跛腳期預算戰同步升溫</h3>
-<div class="feature-sources">
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 1</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="美國時政外部專題">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="福克斯新聞">
+<p class="ext-kicker">福克斯新聞</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/us-politics-ext1-fox.jpg" alt="特朗普下令司法部調查民主黨「彈劾威脅」" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/us-politics-ext1-fox.jpg" alt="特朗普下令司法部調查民主黨「彈劾威脅」" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：福克斯新聞） 原文標題：Trump orders DOJ probe into Democrats over alleged threats against administration officials</figcaption>
 </figure>
 <h4><a href="https://www.foxnews.com/politics/trump-orders-doj-probe-democrats-over-alleged-threats-against-admin-officials" target="_blank" rel="noopener">特朗普下令司法部調查民主黨「彈劾威脅」</a></h4>
 <p>美國總統特朗普在民主黨重奪國會參眾兩院多數後，於 11 月 7 日在自家社交平台發文，稱已指示司法部調查民主黨議員「威脅」彈劾司法部長布蘭奇及其他官員的做法。他寫道，民主黨正到處以彈劾和各種懲罰威脅多人，包括司法部長，卻「承認沒有理由這樣做」。據福克斯新聞報道，選舉日後已有兩名眾議員公開表示支持彈劾布蘭奇；特朗普則否認布蘭奇或其他官員有任何可被彈劾的行為。帖文點名的民主黨人只有密歇根州聯邦參議員斯洛特金，指她揚言要對付認同共和黨價值的年輕人；報道認為這是針對她 10 月 13 日在芝加哥大學的講話，她當時說希望年輕人把加入特朗普政府想成會替自己惹來麻煩，從而形成阻嚇。特朗普又稱民主黨以監禁威脅共和黨捐款人，但並未點出是哪些人。他要求把這些行為當「刑事作為」調查，並稱相關人士應被監禁。</p>
 <p class="meta"><span class="outlet">福克斯新聞</span><span class="lean">偏右</span> · <a class="src" href="https://www.foxnews.com/politics/trump-orders-doj-probe-democrats-over-alleged-threats-against-admin-officials" target="_blank" rel="noopener">原文</a></p>
 </article>
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 2</p>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="《華盛頓郵報》">
+<p class="ext-kicker">《華盛頓郵報》</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/us-politics-ext2-wapo.jpg" alt="《華盛頓郵報》報社品牌卡，非新聞現場照" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/us-politics-ext2-wapo.jpg" alt="《華盛頓郵報》報社品牌卡，非新聞現場照" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>《華盛頓郵報》報社品牌卡，非新聞現場照</figcaption>
 </figure>
 <h4><a href="https://www.washingtonpost.com/politics/2026/11/28/trump-huang-nvidia-midterms-tariffs-unpopular-billionaires/78a8ad96-eb2a-11f1-8db0-6f1e3c389e7c_story.html" target="_blank" rel="noopener">選民給予懲罰，特朗普仍堅持原議程</a></h4>
@@ -436,12 +434,19 @@ figcaption {
 <p class="meta"><span class="outlet">《華盛頓郵報》轉載美聯社</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.washingtonpost.com/politics/2026/11/28/trump-huang-nvidia-midterms-tariffs-unpopular-billionaires/78a8ad96-eb2a-11f1-8db0-6f1e3c389e7c_story.html" target="_blank" rel="noopener">原文</a>　<span class="orig-en">原文標題：Voters delivered a rebuke. But Trump is sticking to his agenda</span></p>
 </article>
 </div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示福克斯新聞"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示《華盛頓郵報》"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
 </aside>
 <p class="items-label">短訊 · 5則</p>
 <div class="items-grid">
 <article class="story lead">
 <div class="story-thumb reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/us-politics-ext1-fox.jpg" alt="特朗普下令司法部調查民主黨「彈劾威脅」" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/us-politics-ext1-fox.jpg" alt="特朗普下令司法部調查民主黨「彈劾威脅」" loading="lazy" referrerpolicy="no-referrer">
 </div>
 <h3><a href="https://www.foxnews.com/politics/trump-orders-doj-probe-democrats-over-alleged-threats-against-admin-officials" target="_blank" rel="noopener">特朗普本月指示司法部調查民主黨「彈劾威脅」；司法部長其後稱沒有針對議員言論的刑事調查</a></h3>
 <p class="dek">特朗普 11 月 7 日下令調查他所謂民主黨以彈劾和懲罰作威脅的行為，並點名參議員斯洛特金。司法部長布蘭奇 11 月 12 日稱，目前沒有針對議員言論的刑事調查。</p>
@@ -469,43 +474,32 @@ figcaption {
 </article>
 </div>
 </section>
-
 <section class="zone" id="zone-us-finance">
 <div class="section-head">
-<span class="section-no">02</span>
+<p class="section-kicker">US Finance</p>
 <h2>美國金融</h2>
 </div>
 <p class="zone-sub">US Finance · 專題＋5則</p>
-<div class="hero-strip">
-<div class="stat-card">
-<p class="label">9 月底資產</p>
-<p class="num">59<small>億美元</small></p>
-<p class="hint">9 月底資產</p>
-</div>
-<div class="stat-card">
-<p class="label">存款保險基金估計成本</p>
-<p class="num">18.3<small>億美元</small></p>
-<p class="hint">存款保險基金估計成本</p>
-</div>
-</div>
 <aside class="feature">
-<p class="fkicker">美國金融專題 · 兩則外部專題</p>
+<p class="fkicker">美國金融專題</p>
 <h3>聯合富達銀行被關閉，為 2024 年以來最大銀行倒閉；第一公民承接幾乎全部存款</h3>
-<div class="feature-sources">
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 1</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="美國金融外部專題">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="美國消費者新聞與商業頻道">
+<p class="ext-kicker">美國消費者新聞與商業頻道</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/us-finance-ext1-cnbc.jpg" alt="聯合富達銀行被接管，為 2024 年以來最大銀行倒閉" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/us-finance-ext1-cnbc.jpg" alt="聯合富達銀行被接管，為 2024 年以來最大銀行倒閉" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：美國消費者新聞與商業頻道） 原文標題：United Fidelity Bank seized in biggest U.S. bank failure since 2024</figcaption>
 </figure>
 <h4><a href="https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html" target="_blank" rel="noopener">聯合富達銀行被接管，為 2024 年以來最大銀行倒閉</a></h4>
 <p>美國貨幣監理署星期五關閉總部位於印第安納州埃文斯維爾的聯合富達銀行，指該行處於「不安全或不穩健」狀態，難以應付存款人提款，並委任聯邦存款保險公司為接管人。聯邦存款保險公司隨即與北卡羅來納州羅利的第一公民銀行達成協議，由後者承接幾乎全部存款並購入幾乎全部資產。該行在印第安納、伊利諾伊、佛羅里達、科羅拉多及美屬維爾京群島共 22 間分行，將於星期一以第一公民銀行名義重開，帳戶自動轉移。截至今年 9 月 30 日，該行約有 59 億美元資產、54 億美元存款。聯邦存款保險公司估計，今次倒閉將令由銀行供款支撐的存款保險基金承擔約 18.3 億美元。以資產計，這是 2024 年費城共和第一銀行倒閉以來美國最大的銀行倒閉個案。存款受保額以 25 萬美元為限，機構稱存戶存款安全。</p>
 <p class="meta"><span class="outlet">美國消費者新聞與商業頻道</span> · <a class="src" href="https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html" target="_blank" rel="noopener">原文</a></p>
 </article>
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 2</p>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="全國公共廣播電台">
+<p class="ext-kicker">全國公共廣播電台</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/us-finance-ext2-npr.jpg" alt="監管關閉聯合富達，本年已是第 7 宗銀行倒閉" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/us-finance-ext2-npr.jpg" alt="監管關閉聯合富達，本年已是第 7 宗銀行倒閉" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：全國公共廣播電台／美聯社） 原文標題：Federal regulators close United Fidelity in biggest U.S. bank closure since 2024</figcaption>
 </figure>
 <h4><a href="https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens" target="_blank" rel="noopener">監管關閉聯合富達，本年已是第 7 宗銀行倒閉</a></h4>
@@ -513,12 +507,19 @@ figcaption {
 <p class="meta"><span class="outlet">全國公共廣播電台</span> · <a class="src" href="https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens" target="_blank" rel="noopener">原文</a></p>
 </article>
 </div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示美國消費者新聞與商業頻道"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示全國公共廣播電台"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
 </aside>
 <p class="items-label">短訊 · 5則</p>
 <div class="items-grid">
 <article class="story lead">
 <div class="story-thumb reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/us-finance-ext1-cnbc.jpg" alt="聯合富達銀行被接管，為 2024 年以來最大銀行倒閉" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/us-finance-ext1-cnbc.jpg" alt="聯合富達銀行被接管，為 2024 年以來最大銀行倒閉" loading="lazy" referrerpolicy="no-referrer">
 </div>
 <h3><a href="https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes" target="_blank" rel="noopener">貨幣監理署關閉聯合富達銀行，資產約 59 億美元，為 2024 年以來最大倒閉</a></h3>
 <p class="dek">星期五關閉，聯邦存款保險公司接管，第一公民銀行承接幾乎全部存款與資產。9 月底資產約 59 億美元、存款約 54 億美元，存款保險基金估計成本約 18.3 億美元。</p>
@@ -546,43 +547,32 @@ figcaption {
 </article>
 </div>
 </section>
-
 <section class="zone" id="zone-hk">
 <div class="section-head">
-<span class="section-no">03</span>
+<p class="section-kicker">Hong Kong</p>
 <h2>港聞</h2>
 </div>
 <p class="zone-sub">Hong Kong · 專題＋5則</p>
-<div class="hero-strip">
-<div class="stat-card">
-<p class="label">疏散</p>
-<p class="num">逾200<small>人</small></p>
-<p class="hint">疏散</p>
-</div>
-<div class="stat-card">
-<p class="label">大型棚架地盤特別巡查開始</p>
-<p class="num">11<small>月30日</small></p>
-<p class="hint">大型棚架地盤特別巡查開始</p>
-</div>
-</div>
 <aside class="feature">
-<p class="fkicker">港聞專題 · 兩則外部專題</p>
+<p class="fkicker">港聞專題</p>
 <h3>屯門利通工業大廈棚網起火，當局初步相信與煙頭有關；周一起特別巡查大型棚架地盤</h3>
-<div class="feature-sources">
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 1</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="港聞外部專題">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="《香港 01》">
+<p class="ext-kicker">《香港 01》</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/hk-ext1-hk01.jpg" alt="消防處：屯門棚架及天台見多個煙頭，初步相信為火警肇因" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/hk-ext1-hk01.jpg" alt="消防處：屯門棚架及天台見多個煙頭，初步相信為火警肇因" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：香港 01） 原文標題：屯門棚架火｜消防處：棚架及天台見多個煙頭　初步相信為火警肇因</figcaption>
 </figure>
 <h4><a href="https://www.hk01.com/%E7%AA%81%E7%99%BC/60416037/%E5%B1%AF%E9%96%80%E6%A3%9A%E6%9E%B6%E7%81%AB-%E6%B6%88%E9%98%B2%E8%99%95-%E6%A3%9A%E6%9E%B6%E5%8F%8A%E5%A4%A9%E5%8F%B0%E8%A6%8B%E5%A4%9A%E5%80%8B%E7%85%99%E9%A0%AD-%E5%88%9D%E6%AD%A5%E7%9B%B8%E4%BF%A1%E7%82%BA%E7%81%AB%E8%AD%A6%E8%82%87%E5%9B%A0" target="_blank" rel="noopener">消防處：屯門棚架及天台見多個煙頭，初步相信為火警肇因</a></h4>
 <p>屯門建旺街 4 號利通工業大廈外牆棚架 11 月 28 日下午起火，逾 200 人疏散，無人受傷。消防處回覆《香港 01》指，初步相信火警原因沒有可疑，起火位置為外牆 3 樓平台，火勢由下而上蔓延；平台上發現焚毀雜物及煙包。當日維修工程並不牽涉明火工具，消防處又在天台及外牆棚架各處發現多個煙頭，初步相信起火與煙頭有關。消防處下午 2 時 05 分接報，5 分鐘後到場，2 時 40 分救熄，外牆部分棚架被燒毀。事後測試顯示火警警報、消防栓喉轆及花灑系統可運作，水缸水量足夠。處方已牽頭成立跨部門調查組，成員包括屋宇署、勞工處及政府化驗所。報道並指，事發時沒有人啟動手動火警鐘掣，所以火警鐘沒有響起。消防處曾於 11 月 3 日巡查該大廈，當時確定消防裝置處於有效操作狀態。建築地盤自 7 月 17 日起全面禁煙。</p>
 <p class="meta"><span class="outlet">《香港 01》</span> · <a class="src" href="https://www.hk01.com/%E7%AA%81%E7%99%BC/60416037/%E5%B1%AF%E9%96%80%E6%A3%9A%E6%9E%B6%E7%81%AB-%E6%B6%88%E9%98%B2%E8%99%95-%E6%A3%9A%E6%9E%B6%E5%8F%8A%E5%A4%A9%E5%8F%B0%E8%A6%8B%E5%A4%9A%E5%80%8B%E7%85%99%E9%A0%AD-%E5%88%9D%E6%AD%A5%E7%9B%B8%E4%BF%A1%E7%82%BA%E7%81%AB%E8%AD%A6%E8%82%87%E5%9B%A0" target="_blank" rel="noopener">原文</a></p>
 </article>
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 2</p>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="香港電台">
+<p class="ext-kicker">香港電台</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/hk-ext2-rthk.jpg" alt="屯門工廈棚架火警料由煙頭造成，鄧炳強重申法例不容許地盤吸煙" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/hk-ext2-rthk.jpg" alt="屯門工廈棚架火警料由煙頭造成，鄧炳強重申法例不容許地盤吸煙" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：香港電台） 原文標題：屯門工廈棚架火警料由煙頭造成　鄧炳強重申法例不容許地盤吸煙</figcaption>
 </figure>
 <h4><a href="https://news.rthk.hk/rthk/ch/component/k2/1879634-20261129.htm" target="_blank" rel="noopener">屯門工廈棚架火警料由煙頭造成，鄧炳強重申法例不容許地盤吸煙</a></h4>
@@ -590,12 +580,19 @@ figcaption {
 <p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879634-20261129.htm" target="_blank" rel="noopener">原文</a></p>
 </article>
 </div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示《香港 01》"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示香港電台"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
 </aside>
 <p class="items-label">短訊 · 5則</p>
 <div class="items-grid">
 <article class="story lead">
 <div class="story-thumb reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/hk-ext1-hk01.jpg" alt="消防處：屯門棚架及天台見多個煙頭，初步相信為火警肇因" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/hk-ext1-hk01.jpg" alt="消防處：屯門棚架及天台見多個煙頭，初步相信為火警肇因" loading="lazy" referrerpolicy="no-referrer">
 </div>
 <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879634-20261129.htm" target="_blank" rel="noopener">鄧炳強：屯門工廈棚網火警初步相信由煙頭造成，將再檢查已合格棚網</a></h3>
 <p class="dek">他星期日稱火警警報及消防系統正常，並重申法例不容許地盤吸煙。勞工處周一起特別巡查大型棚架地盤。</p>
@@ -623,43 +620,32 @@ figcaption {
 </article>
 </div>
 </section>
-
 <section class="zone" id="zone-uk-eu">
 <div class="section-head">
-<span class="section-no">04</span>
+<p class="section-kicker">UK &amp; Europe</p>
 <h2>英國＋歐洲</h2>
 </div>
 <p class="zone-sub">UK &amp; Europe · 專題＋5則</p>
-<div class="hero-strip">
-<div class="stat-card">
-<p class="label">學費補充協議談判期</p>
-<p class="num">6<small>個月</small></p>
-<p class="hint">學費補充協議談判期</p>
-</div>
-<div class="stat-card">
-<p class="label">英國本科生學費上限</p>
-<p class="num">9,790<small>英鎊</small></p>
-<p class="hint">英國本科生學費上限</p>
-</div>
-</div>
 <aside class="feature">
-<p class="fkicker">英國＋歐洲專題 · 兩則外部專題</p>
+<p class="fkicker">英國＋歐洲專題</p>
 <h3>伯恩漢歐盟重置協議卡在學費，首相稱再加入歐盟不公投「不可想像」</h3>
-<div class="feature-sources">
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 1</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="英國＋歐洲外部專題">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="英國廣播公司">
+<p class="ext-kicker">英國廣播公司</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/ukeu-ext1-bbc.jpg" alt="首相答問：巴德諾克追問歐盟學生學費" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/ukeu-ext1-bbc.jpg" alt="首相答問：巴德諾克追問歐盟學生學費" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：英國廣播公司） 原文標題：PMQs: Kemi Badenoch challenges Andy Burnham over university fees for EU students</figcaption>
 </figure>
 <h4><a href="https://www.bbc.co.uk/news/articles/cw4gn8lxj5r1o" target="_blank" rel="noopener">首相答問：巴德諾克追問歐盟學生學費</a></h4>
 <p>保守黨黨魁巴德諾克在首相答問環節追問，英歐重置協議會否讓歐盟學生在英國繳付較低學費。首相伯恩漢稱學費是「另一項協議」，討論仍在進行。被問到能否排除歐盟學生繳付與英國學生相同的學費時，他說這是「歐洲的談判立場」，「不會被放到台面上」。上星期五的英歐峰會已就英國食品出口、碳排放交易和青年交流達成協議；聯合聲明亦寫明，雙方將在六個月內就歐盟學生赴英、英國學生赴歐的學費商討補充協議。早前有歐盟消息指，集團可能要待學費達成共識才落實較大範圍的協議；英方則堅持，即便學費談不成，食品、碳排放和青年計劃仍會生效。目前歐盟學生在英國通常按國際生收費，約每年 11,400 至 38,000 英鎊；英國本科生學費上限為 9,790 英鎊。大學界擔心若把歐盟學生收費降至本地水平，每年或損失數以億計英鎊。首相官方發言人其後對記者說，不會搶在談判結果之前作答。</p>
 <p class="meta"><span class="outlet">英國廣播公司</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.co.uk/news/articles/cw4gn8lxj5r1o" target="_blank" rel="noopener">原文</a></p>
 </article>
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 2</p>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="《愛爾蘭檢查者報》">
+<p class="ext-kicker">《愛爾蘭檢查者報》</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/ukeu-ext2-irishexaminer.jpg" alt="伯恩漢稱不經公投再加入歐盟「不可想像」" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/ukeu-ext2-irishexaminer.jpg" alt="伯恩漢稱不經公投再加入歐盟「不可想像」" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：愛爾蘭檢查者報） 原文標題：Andy Burnham says UK won't rejoin EU without referendum</figcaption>
 </figure>
 <h4><a href="https://www.irishexaminer.com/world/arid-41941692.html" target="_blank" rel="noopener">伯恩漢稱不經公投再加入歐盟「不可想像」</a></h4>
@@ -667,12 +653,19 @@ figcaption {
 <p class="meta"><span class="outlet">《愛爾蘭檢查者報》</span><span class="lean">中間</span> · <a class="src" href="https://www.irishexaminer.com/world/arid-41941692.html" target="_blank" rel="noopener">原文</a></p>
 </article>
 </div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示英國廣播公司"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示《愛爾蘭檢查者報》"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
 </aside>
 <p class="items-label">短訊 · 5則</p>
 <div class="items-grid">
 <article class="story lead">
 <div class="story-thumb reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/ukeu-ext1-bbc.jpg" alt="首相答問：巴德諾克追問歐盟學生學費" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/ukeu-ext1-bbc.jpg" alt="首相答問：巴德諾克追問歐盟學生學費" loading="lazy" referrerpolicy="no-referrer">
 </div>
 <h3><a href="https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo" target="_blank" rel="noopener">西班牙今日舉行提前大選，截稿時投票剛開始，未有點票結果</a></h3>
 <p class="dek">投票站當地上午 9 時（香港時間下午 4 時）開放，晚上 8 時結束。眾議院 350 席，組閣門檻 176 席。多數選前民調顯示人民黨微弱領先，若要執政很可能需要極右「呼聲黨」。首相桑切斯在住房改革被否決後提前約八個月選舉。截稿時不宜把民調寫成當選。</p>
@@ -700,43 +693,32 @@ figcaption {
 </article>
 </div>
 </section>
-
 <section class="zone" id="zone-intl-soc">
 <div class="section-head">
-<span class="section-no">05</span>
+<p class="section-kicker">International Society</p>
 <h2>國際社會</h2>
 </div>
 <p class="zone-sub">International Society · 專題＋5則</p>
-<div class="hero-strip">
-<div class="stat-card">
-<p class="label">艾森科特組閣期限</p>
-<p class="num">12<small>月6日</small></p>
-<p class="hint">艾森科特組閣期限</p>
-</div>
-<div class="stat-card">
-<p class="label">議會多數門檻</p>
-<p class="num">61<small>席</small></p>
-<p class="hint">議會多數門檻</p>
-</div>
-</div>
 <aside class="feature">
-<p class="fkicker">國際社會專題 · 兩則外部專題</p>
+<p class="fkicker">國際社會專題</p>
 <h3>內塔尼亞胡提出聯合政府，由反對派艾森科特先任總理</h3>
-<div class="feature-sources">
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 1</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="國際社會外部專題">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="《新消息報》">
+<p class="ext-kicker">《新消息報》</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/intl-ext1-ynet.jpg" alt="內塔尼亞胡同意輪任，由艾森科特先任總理" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/intl-ext1-ynet.jpg" alt="內塔尼亞胡同意輪任，由艾森科特先任總理" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：新消息報） 原文標題：Netanyahu agrees to let Eisenkot serve first as prime minister in proposed rotation deal</figcaption>
 </figure>
 <h4><a href="https://www.ynetnews.com/article/hkohjtd1me" target="_blank" rel="noopener">內塔尼亞胡同意輪任，由艾森科特先任總理</a></h4>
 <p>以色列看守總理內塔尼亞胡星期六晚上再度呼籲組成全國聯合政府，並首次表示願意接受輪任安排，由「正直」黨主席、前總參謀長艾森科特先任總理，他自己先任候補總理。他說，鑒於「存在威脅的規模」，以及「有可能組成一個沒有能力應對這一威脅的政府」，他作為領導人的責任是把包括「最大黨應領導」在內的原則暫時放下。他要求立刻開始「真誠、加速」的談判，並稱對方也要願意妥協。民主黨主席戈蘭回應「別再玩把戲」，稱內塔尼亞胡已敗，應組成更替與復原的政府。貝內特陣營第二號人物拉皮德則稱，這是「慣騙者的又一透明騙局」，唯一檢驗辦法是先宣誓成立由艾森科特領導的政府，再談要不要擴大。利伯曼早前亦警告，此類宣布可能只是政治動作。10 月 27 日選舉後，內塔尼亞胡陣營拿下 53 席，艾森科特一方猶太反對派約 48 席，兩陣營都未過 120 席中的 61 席多數。</p>
 <p class="meta"><span class="outlet">以色列《新消息報》英文網</span><span class="lean">中間偏右</span> · <a class="src" href="https://www.ynetnews.com/article/hkohjtd1me" target="_blank" rel="noopener">原文</a></p>
 </article>
-<article class="ext-feature">
-<p class="ext-kicker">外部專題 2</p>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="英國廣播公司">
+<p class="ext-kicker">英國廣播公司</p>
 <figure class="hero reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/intl-ext2-bbc.jpg" alt="以色列兩位領導人原定舉行關鍵會談以打破選舉僵局" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/intl-ext2-bbc.jpg" alt="以色列兩位領導人原定舉行關鍵會談以打破選舉僵局" loading="lazy" referrerpolicy="no-referrer">
 <figcaption>外稿配圖。（圖：英國廣播公司） 原文標題：Israeli leadership rivals to hold critical talks to break election deadlock</figcaption>
 </figure>
 <h4><a href="https://www.bbc.com/news/articles/cmd7122nrnygo" target="_blank" rel="noopener">以色列兩位領導人原定舉行關鍵會談以打破選舉僵局</a></h4>
@@ -744,12 +726,19 @@ figcaption {
 <p class="meta"><span class="outlet">英國廣播公司</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.com/news/articles/cmd7122nrnygo" target="_blank" rel="noopener">原文</a></p>
 </article>
 </div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示《新消息報》"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示英國廣播公司"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
 </aside>
 <p class="items-label">短訊 · 5則</p>
 <div class="items-grid">
 <article class="story lead">
 <div class="story-thumb reveal-media">
-<img src="今日要聞-2026-11-29-sixzone-datavis-assets/intl-ext1-ynet.jpg" alt="內塔尼亞胡同意輪任，由艾森科特先任總理" loading="lazy" referrerpolicy="no-referrer">
+<img src="assets/intl-ext1-ynet.jpg" alt="內塔尼亞胡同意輪任，由艾森科特先任總理" loading="lazy" referrerpolicy="no-referrer">
 </div>
 <h3><a href="https://www.bbc.com/news/articles/cmd7122nrnygo" target="_blank" rel="noopener">內塔尼亞胡提出由艾森科特先任總理的輪任聯合政府，雙方原定今日早上記者會談</a></h3>
 <p class="dek">10 月選舉後兩陣營都未過 61 席。內塔尼亞胡星期六提出由艾森科特先任總理的輪任安排，雙方原定星期日早上再談。艾森科特組閣期限為 12 月 6 日。截稿時會談結果尚未從可核實稿確認。</p>
@@ -777,10 +766,50 @@ figcaption {
 </article>
 </div>
 </section>
-
+<section class="zone" id="zone-world-hot">
+<div class="section-head">
+<p class="section-kicker">World Briefs</p>
+<h2>全球熱門</h2>
+</div>
+<p class="zone-sub">World Briefs · 短訊 · 5則</p>
+<p class="items-label">短訊 · 5則</p>
+<div class="items-grid">
+<article class="story lead">
+<h3><a href="https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573" target="_blank" rel="noopener">台灣地方選舉揭曉，廢除「非核家園」公投通過</a></h3>
+<p class="dek">台灣星期六舉行地方選舉及核電公投。22 縣市國民黨 11 席、民進黨 10 席、無黨籍 1 席；民進黨較四年前倍增並翻轉台中。公投以 743 萬 4677 票贊成、455 萬 7768 票反對通過，投票率 62.79%，廢除「非核家園」政策，但不等於立即重啟核電。國台辦稱統一大勢不因選舉改變。</p>
+<p class="meta"><span class="outlet">《台北時報》</span><span class="lean">偏綠／中間偏左</span> · <a class="src" href="https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573" target="_blank" rel="noopener">原文</a>　<span class="outlet">美聯社</span><span class="lean">中間</span> · <a class="src" href="https://apnews.com/article/taiwan-nuclear-free-homeland-policy-election-ai-e4ca5bd52b6f53aed44626aa22ae4767" target="_blank" rel="noopener">原文</a>　<span class="outlet">路透社經 GMA 轉載</span><span class="lean">中間</span> · <a class="src" href="https://www.gmanetwork.com/news/topstories/world/1011092/china-says-reunification-cannot-be-stopped-after-taiwan-election/story/" target="_blank" rel="noopener">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea" target="_blank" rel="noopener">烏俄再相互空襲，美聯社稱兩地合計至少 4 死</a></h3>
+<p class="dek">烏克蘭當局星期天表示，俄軍通宵以約 140 架無人機等來襲，防空攔截 101 架，敖德薩及扎波羅熱等地遇襲。美聯社綜合雙方消息，兩地攻擊合計至少 4 死、20 多人受傷。俄方稱連續第二夜擊落逾 1000 架烏克蘭無人機。</p>
+<p class="meta"><span class="outlet">美聯社</span><span class="lean">中間</span> · <a class="src" href="https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea" target="_blank" rel="noopener">原文</a>　<span class="outlet">歐新社</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight" target="_blank" rel="noopener">原文</a></p>
+</article>
+<article class="story">
+<div class="story-thumb">
+<img src="assets/world-hot-afghan-bbc.jpg" alt="阿富汗昆納爾省學校旁爆炸，官方稱至少 10 名學生死亡" loading="lazy" referrerpolicy="no-referrer">
+</div>
+<h3><a href="https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o" target="_blank" rel="noopener">阿富汗昆納爾省學校旁爆炸，官方稱至少 10 名學生死亡</a></h3>
+<p class="dek">阿富汗東部昆納爾省首府阿薩達巴德一所中學旁，星期六上午發生爆炸。塔利班內政部對英國廣播公司表示，至少 10 名學生死亡、110 人受傷，初步指鄰近礦業炸藥庫因疏忽引爆，調查仍在進行。路透較早引述同一部門稱 7 死，屬較早通報。</p>
+<p class="meta"><span class="outlet">英國廣播公司</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o" target="_blank" rel="noopener">原文</a>　<span class="outlet">美聯社經 CNA 轉載</span><span class="lean">中間</span> · <a class="src" href="https://www.channelnewsasia.com/world/explosion-school-in-eastern-afghanistan-kills-10-wounds-110-6589256" target="_blank" rel="noopener">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155" target="_blank" rel="noopener">國際海洋法法庭拒批阿根廷暫停福克蘭附近油田工程</a></h3>
+<p class="dek">國際海洋法法庭星期六以 18 票對 3 票，拒絕阿根廷申請暫時停止福克蘭群島附近「海獅」石油項目。美聯社報道，項目估值約 21 億美元；法官認為主權爭議未決前，不能批准這項臨時禁制。</p>
+<p class="meta"><span class="outlet">美聯社</span><span class="lean">中間</span> · <a class="src" href="https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155" target="_blank" rel="noopener">原文</a></p>
+</article>
+<article class="story">
+<div class="story-thumb">
+<img src="assets/world-hot-laquake-bbc.jpg" alt="洛杉磯近海發生 5.0 級地震，官方稱未見重大傷亡" loading="lazy" referrerpolicy="no-referrer">
+</div>
+<h3><a href="https://www.bbc.com/news/articles/cr8684v6p73wo" target="_blank" rel="noopener">洛杉磯近海發生 5.0 級地震，官方稱未見重大傷亡</a></h3>
+<p class="dek">美國地質調查所表示，星期六上午當地約 9 時 30 分，洛杉磯曼哈頓海灘近海約 10 公里處發生規模 5.0 地震，其後超過 40 次餘震。洛杉磯國際機場有玻璃破裂，一架達美航班被指示中止降落。市消防局稱未接獲重大傷亡或結構損毀。</p>
+<p class="meta"><span class="outlet">英國廣播公司</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.com/news/articles/cr8684v6p73wo" target="_blank" rel="noopener">原文</a></p>
+</article>
+</div>
+</section>
 <section class="zone" id="zone-epl">
 <div class="section-head">
-<span class="section-no">06</span>
+<p class="section-kicker">Premier League</p>
 <h2>體育英超</h2>
 </div>
 <p class="zone-sub">Premier League · 短訊 · 5則</p>
@@ -813,29 +842,55 @@ figcaption {
 </article>
 </div>
 </section>
-
-  <footer class="site-foot">今日要聞 · 六區日報 · datavis · 2026年11月29日新格式試版<br>圖片已下載為本地相對路徑，無 hotlink、無 base64。數字僅取自槽位稿已出現之數據，未另造。截稿香港時間約 16:20。今朝三區舊刊不改。</footer>
 </main>
+  <footer class="site-foot">今日要聞 · 七區日報 · 2026年11月29日新格式試版<br>圖片已下載為本地相對路徑，無 hotlink、無 base64。數字僅取自槽位稿已出現之數據，未另造。六區截稿香港時間約 16:20；全球熱門區於約 22:40 補入。今朝三區舊刊不改。</footer>
+</div>
 <script>
-
 (function () {
-  var nodes = document.querySelectorAll('.reveal-media');
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce || !('IntersectionObserver' in window)) {
-    nodes.forEach(function (el) { el.classList.add('is-in'); });
-    return;
-  }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-in');
-        io.unobserve(entry.target);
-      }
-    });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
-  nodes.forEach(function (el) { io.observe(el); });
-})();
+  document.querySelectorAll("[data-carousel]").forEach(function (root) {
+    var viewport = root.querySelector(".carousel-viewport");
+    var slides = Array.prototype.slice.call(root.querySelectorAll(".carousel-slide"));
+    var prev = root.querySelector(".carousel-prev");
+    var next = root.querySelector(".carousel-next");
+    var dots = Array.prototype.slice.call(root.querySelectorAll(".carousel-dot"));
+    if (!viewport || !slides.length) return;
 
+    function currentIndex() {
+      var left = viewport.scrollLeft;
+      var idx = 0, best = Infinity;
+      slides.forEach(function (s, i) {
+        var d = Math.abs(s.offsetLeft - left);
+        if (d < best) { best = d; idx = i; }
+      });
+      return idx;
+    }
+    function go(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      viewport.scrollTo({ left: slides[i].offsetLeft, behavior: reduce ? "auto" : "smooth" });
+      update(i);
+    }
+    function update(i) {
+      if (typeof i !== "number") i = currentIndex();
+      dots.forEach(function (d, n) {
+        d.setAttribute("aria-current", n === i ? "true" : "false");
+      });
+      if (prev) prev.disabled = i === 0;
+      if (next) next.disabled = i === slides.length - 1;
+    }
+    if (prev) prev.addEventListener("click", function () { go(currentIndex() - 1); });
+    if (next) next.addEventListener("click", function () { go(currentIndex() + 1); });
+    dots.forEach(function (d, n) {
+      d.addEventListener("click", function () { go(n); });
+    });
+    viewport.addEventListener("scroll", function () { update(); }, { passive: true });
+    root.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(currentIndex() - 1); }
+      if (e.key === "ArrowRight") { e.preventDefault(); go(currentIndex() + 1); }
+    });
+    update(0);
+  });
+})();
 </script>
 </body>
 </html>
