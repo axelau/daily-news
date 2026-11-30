@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日要聞｜2026年11月30日｜七區日報</title>
+<meta name="description" content="今日要聞／七區日報，2026年11月30日刊。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f6;
+  --ink: #1a1a1a;
+  --ink-soft: #2a2a2a;
+  --muted: #5a5752;
+  --line: #e6e2da;
+  --line-strong: #1a1a1a;
+  --accent: #1a1a1a;
+  --card: #ffffff;
+  --wash: #f1efe9;
+  --max: 1080px;
+  --serif: "Noto Serif TC", "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Noto Sans TC", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { color: var(--ink-soft); }
+img { max-width: 100%; height: auto; }
+
+.page {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 1.4rem 4.5rem;
+}
+
+.masthead {
+  padding: 1.85rem 0 0;
+}
+.brand-kicker {
+  margin: 0 0 0.55rem;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--ink);
+}
+.masthead-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid var(--line-strong);
+}
+.masthead h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.35rem, 6.6vw, 3.85rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.date-line {
+  margin: 0;
+  max-width: 22rem;
+  text-align: right;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+@media (max-width: 640px) {
+  .masthead-row { flex-direction: column; align-items: flex-start; }
+  .date-line { text-align: left; max-width: none; }
+}
+
+.section-nav {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  border-bottom: 1px solid var(--line);
+  margin: 0 -1.4rem;
+  padding: 0 1.4rem;
+}
+.section-nav a {
+  flex: 0 0 auto;
+  display: inline-block;
+  padding: 0.95rem 0.95rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--ink);
+  border-bottom: 1px solid transparent;
+  margin-bottom: -1px;
+  white-space: nowrap;
+}
+.section-nav a:hover,
+.section-nav a:focus-visible {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+.deck {
+  margin: 1.6rem 0 0.6rem;
+  padding: 0.35rem 0 1.7rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.zone {
+  padding: 2.85rem 0 2.25rem;
+  border-bottom: 1px solid var(--line);
+}
+.zone:last-of-type { border-bottom: none; }
+.section-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 0.55rem;
+}
+.section-kicker {
+  margin: 0 0 0.4rem;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.section-head h2 {
+  margin: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--serif);
+  font-size: clamp(1.55rem, 3.5vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.zone-sub {
+  margin: 0.75rem 0 1.55rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.feature {
+  margin: 0 0 2.15rem;
+}
+.feature .fkicker {
+  margin: 0 0 0.55rem;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+.feature > h3 {
+  margin: 0 0 1.35rem;
+  font-family: var(--serif);
+  font-size: clamp(1.38rem, 3.1vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+}
+
+.carousel {
+  position: relative;
+}
+.carousel-viewport {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: auto;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.carousel-viewport::-webkit-scrollbar { display: none; }
+.carousel-track {
+  display: flex;
+  gap: 1rem;
+  padding-bottom: 0.2rem;
+}
+.carousel-slide {
+  flex: 0 0 calc(86% - 0.5rem);
+  scroll-snap-align: start;
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+@media (max-width: 700px) {
+  .carousel-slide { flex: 0 0 calc(85% - 0.5rem); }
+}
+.ext-feature { padding: 0 0 1.25rem; }
+.ext-feature figure {
+  margin: 0 0 0.95rem;
+}
+.ext-feature figure img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: var(--wash);
+}
+.ext-feature figcaption {
+  margin: 0.55rem 1.1rem 0;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.ext-kicker {
+  margin: 0 1.1rem 0.45rem;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+.ext-feature h4 {
+  margin: 0 1.1rem 0.7rem;
+  font-family: var(--serif);
+  font-size: 1.22rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+.ext-feature h4 a { text-decoration: none; }
+.ext-feature > p:not(.meta):not(.ext-kicker) {
+  margin: 0 1.1rem 0.95rem;
+  font-size: 0.97rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.ext-feature .meta { margin: 0 1.1rem; }
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  margin-top: 0.95rem;
+}
+.carousel-btn {
+  width: 2.15rem;
+  height: 2.15rem;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.carousel-btn:hover:not(:disabled) {
+  background: var(--ink);
+  color: var(--bg);
+}
+.carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.carousel-dots {
+  display: flex;
+  gap: 0.35rem;
+  margin: 0 0.35rem;
+}
+.carousel-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #c9c4bb;
+  cursor: pointer;
+}
+.carousel-dot[aria-current="true"] { background: var(--ink); }
+
+.items-label {
+  margin: 0 0 0.9rem;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+.items-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 1.8rem;
+}
+@media (max-width: 700px) {
+  .items-grid { grid-template-columns: 1fr; }
+}
+.story {
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--line);
+}
+.story.lead {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--line-strong);
+  padding-top: 1.35rem;
+}
+.story h3 {
+  margin: 0 0 0.5rem;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+.story.lead h3 { font-size: 1.28rem; line-height: 1.28; }
+.story h3 a { text-decoration: none; }
+.story .dek {
+  margin: 0 0 0.55rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+.meta {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.outlet { font-weight: 700; color: var(--ink-soft); }
+.lean {
+  display: inline-block;
+  margin-left: 0.3rem;
+  padding: 0.02rem 0.35rem;
+  border: 1px solid var(--line);
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--wash);
+}
+.src { margin-left: 0.15rem; color: var(--ink-soft); }
+.src:hover { color: var(--ink); }
+.story-thumb {
+  float: right;
+  width: 140px;
+  margin: 0 0 0.55rem 1rem;
+  overflow: hidden;
+  background: var(--wash);
+}
+.story.lead .story-thumb { width: 200px; }
+.story-thumb img {
+  display: block;
+  width: 100%;
+  height: 96px;
+  object-fit: cover;
+}
+.story.lead .story-thumb img { height: 120px; }
+@media (max-width: 560px) {
+  .story-thumb { width: 96px; }
+  .story.lead .story-thumb { width: 120px; }
+  .story-thumb img, .story.lead .story-thumb img { height: 72px; }
+}
+.story::after { content: ""; display: table; clear: both; }
+
+.site-foot {
+  margin-top: 2.6rem;
+  padding: 1.55rem 0 0.5rem;
+  border-top: 1px solid var(--line-strong);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-align: left;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .carousel-viewport { scroll-behavior: auto; }
+}
+
+/* 範本佔位：灰色洗底，無需圖片檔。已刊頁可刪除此段。 */
+.carousel { margin: 0 0 2.15rem; }
+.ph-media {
+  display: block;
+  width: 100%;
+  height: 220px;
+  background: var(--wash);
+}
+.story-thumb .ph-media { height: 96px; }
+.story.lead .story-thumb .ph-media { height: 120px; }
+@media (max-width: 560px) {
+  .story-thumb .ph-media,
+  .story.lead .story-thumb .ph-media { height: 72px; }
+}
+
+/* 純文字專題卡：無圖、無空相框 */
+.ext-feature.text-only { padding-top: 1.15rem; }
+</style></head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <p class="brand-kicker">今日要聞／七區日報</p>
+    <div class="masthead-row">
+      <h1>今日要聞</h1>
+      <p class="date-line">2026年11月30日星期一　書面繁中　候選包截稿約 08:50，編輯補核至約 10:30</p>
+    </div>
+    <nav class="section-nav" aria-label="七區導覽">
+      <a href="#zone-us-politics">美國時政</a>
+      <a href="#zone-us-finance">美國金融</a>
+      <a href="#zone-hk">港聞</a>
+      <a href="#zone-uk-eu">英國＋歐洲</a>
+      <a href="#zone-intl-soc">國際社會</a>
+      <a href="#zone-world-hot">全球熱門</a>
+      <a href="#zone-epl">體育英超</a>
+    </nav>
+  </header>
+<main>
+  <p class="deck">今日七線：美國時政看跛腳期三件並行的事——黃仁勳本周國會聽證、民主黨周二選參院領袖，以及 Nikki Haley 稱不會參選、要共和黨自我校正；美國金融是聯合富達周一以第一公民名義重開，同時看周五收市與油價周線；港聞是神舟二十三號返回、黎家盈出艙，並讀青衣三級火與灣仔國際刑警大會開幕；英歐是西班牙右翼過半、桑切斯承認落敗，阿爾巴尼亞示威與伯恩漢的公投紅線分卡並讀；國際社會是荷姆茲海峽通航爭拗、以色列組閣暫無後續談判，以及胡塞與沙特方向交火；全球熱門是台灣九合一名單、Mike Love 逝世與杜特爾特海牙開審；英超是周日完場的阿仙奴對曼城、般尼茅夫連勝與墨爾西塞德打吡。候選包截稿後，編輯補核已有獨立全文的短訊。美國時政、英歐、港聞、英超短訊各 5 則；美國金融 4 則；國際社會與全球熱門各 3 則。少於 5 則的區不為湊數編寫未核全文者，版面按實際則數排。</p>
+  <p class="meta">12/1 參院領袖投票｜22 間分行重開｜12/6 中九龍繞道通車｜西班牙右翼 184 席｜布倫特周五收 95.44 美元｜阿仙奴 2:2 曼城</p>
+<section class="zone" id="zone-us-politics">
+<div class="section-head">
+<p class="section-kicker">US Politics</p>
+<h2>美國時政</h2>
+</div>
+<p class="zone-sub">並讀本周英偉達行政總裁的國會聽證、民主黨即將接管參眾兩院前的領袖之爭，以及共和黨人在周日晨間節目中如何解釋中期選舉落敗。三件事都指向 1 月新國會上場前的跛腳期，但主線不同，不宜合成一則。</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="美國時政">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="《衛報》">
+<p class="ext-kicker">《衛報》</p>
+<figure class="hero reveal-media">
+<img src="assets/us-politics-huang-guardian.jpg" alt="議員將追問黃仁勳向 Alice Huang 透露了什麼，以及先進芯片是否流入中國" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Democrats to question Jensen Huang on what information he gave Alice Huang</figcaption>
+</figure>
+<h4><a href="https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang">議員將追問黃仁勳向 Alice Huang 透露了什麼，以及先進芯片是否流入中國</a></h4>
+<p>據《衛報》報道，美國國會議員將要求英偉達行政總裁黃仁勳說明，在被指與 Alice Huang 有婚外情期間，他向對方透露了什麼資訊，以及中國是否藉此取得美國最先進芯片。候任眾議院情報委員會民主黨主席海姆斯周日接受 CNN 訪問時說，他們想了解的包括英偉達的研發地點、先進芯片推出時間表，以至「總統將在中國的什麼地方」，並稱 Alice Huang 是連接英偉達與中方的「橋樑」。報道指，黃仁勳星期二將閉門出席眾議院情報及外交等委員會會議，星期四再出席參議院銀行委員會公開聽證。Alice Huang 曾任新加坡雲端公司 Megaspeed International 負責人，該公司是英偉達海外大客戶之一，採購近 50 億美元芯片及設備；公司本月聲明稱她已於 2025 年 8 月 30 日離職。黃仁勳承認婚外情後曾去職，股價一度蒸發逾 3,300 億美元；數周後董事會在特朗普致電遊說及矽谷領袖施壓下一致讓他復職，白宮曾表示「必須保護我們的天才」。報道引述 CBS 指，特朗普在 2025 年底持有約 1,300 萬至 5,800 萬美元英偉達股票，並在 2025 年 1 月至 2026 年 9 月間進行逾 100 宗相關交易、金額最高可達 9,800 萬美元。德州共和黨眾議員麥考爾周日在 ABC 表示，他理解總統或出於經濟考量，但認為復職構成國家安全風險。英偉達董事會則稱，已獲美國政府高層保證復職不構成國安風險。以上為議員、白宮與公司各方說法，芯片是否被轉運仍待調查，截稿時聽證尚未舉行。</p>
+<p class="meta"><span class="outlet">《衛報》</span><span class="lean">偏左</span> · <a class="src" href="https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="CBS News">
+<p class="ext-kicker">CBS News</p>
+<figure class="hero reveal-media">
+<img src="assets/us-politics-vanhollen-cbs.jpg" alt="范霍倫稱與舒默「首 100 日」分歧不大，周二挑戰參院民主黨領袖" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Van Hollen says there's not "big disagreement on the first 100 days" between him and Schumer</figcaption>
+</figure>
+<h4><a href="https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/">范霍倫稱與舒默「首 100 日」分歧不大，周二挑戰參院民主黨領袖</a></h4>
+<p>據 CBS 新聞報道，馬里蘭州聯邦參議員范霍倫周日在《面對全國》節目表示，他挑戰紐約州參議員舒默競逐參議院民主黨領袖，預期兩人在「首 100 日」不會有「重大分歧」，「但在其後 631 日，我認為會有明顯差異」。民主黨將在明年 1 月接管參眾兩院；黨團訂於星期二（12 月 1 日）投票。范霍倫說，首 100 日主要是「扭轉特朗普政府造成的損害」；更長遠則主張最終應走向「全民醫保」，並表示若不考慮改革冗長辯論（filibuster）規則，要推動政治獻金改革和投票權等議程將難以完成。他認為中期選舉反映選民「渴望改變」，「並不想回到華盛頓照舊辦事」。報道指，舒默自 2017 年起領導參院民主黨，並在今屆中期帶領黨團扭轉九個議席，外界多數預期他仍有足夠支持連任兩年領袖。范霍倫近年因主張限制對以軍售，以及去年前往薩爾瓦多探望被誤遣的馬里蘭居民阿布雷戈・加西亞而受到進步派注意。投票以秘密投票進行，勝出需 28 票。</p>
+<p class="meta"><span class="outlet">CBS News</span><span class="lean">中間</span> · <a class="src" href="https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="NBC News">
+<p class="ext-kicker">NBC News</p>
+<figure class="hero reveal-media">
+<img src="assets/us-politics-haley-nbc.jpg" alt="Nikki Haley：我不會參選；共和黨不要回到「特朗普之前的日子」，但須自我校正" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>此為節目頁面配圖（檔案路徑顯示為 2026 年 4 月素材），未必是當日 Haley 出鏡畫面；勿當作現場新聞照。原文標題：Meet the Press – November 29, 2026</figcaption>
+</figure>
+<h4><a href="https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775">Nikki Haley：我不會參選；共和黨不要回到「特朗普之前的日子」，但須自我校正</a></h4>
+<p>據 NBC《Meet the Press》11 月 29 日節目逐字稿，前聯合國大使、共和黨人 Nikki Haley 被問到中期選舉是否為她打開 2028 年總統之路時說：「我不會參選（I’m not running）。所以問題不在有沒有路可走。」她回顧上一次參選是因為覺得需要較年輕、並聚焦經濟、生活成本、國安與就業的人選，但形容競選過程極耗時耗力，「這是重大決定，現階段我不會這樣做。」談到共和黨未來，她說自己不會判斷這是否 MAGA 運動的起點或終點，但「我們不要回到特朗普之前的日子」：她認為特朗普為共和黨帶來藍領和鄉郊選民，黨因此更好；重點是如何管治，要讓更多錢進入美國人錢包而非企業利益，並指民眾在超市、油站或看股市時都未必感受到這一點。她又說，選民已在票箱表達感受，共和黨現在需要「自我校正」，認真處理生活成本、政府透明度和華盛頓的腐敗，「從今天就要開始處理」。</p>
+<p class="meta"><span class="outlet">NBC News《Meet the Press》</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775">原文</a></p>
+</article>
+</div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示《衛報》"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示CBS News"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示NBC News"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
+<p class="items-label">短訊 · 5則</p>
+<div class="items-grid">
+<article class="story lead">
+<h3><a href="https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775">節目提到有人推動進步派眾議員 Ro Khanna 問鼎 2028</a></h3>
+<p class="dek">NBC《Meet the Press》周日以「民主黨是否更向左轉」為題訪問加州民主黨眾議員 Ro Khanna，開場介紹提到已有一股力量推動這位進步派議員競逐 2028 年總統選舉。Khanna 在同一集亦談到芯片流向問題。此為節目表述，並非宣布正式參選。</p>
+<p class="meta"><span class="outlet">NBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.com/news/articles/c6x29nl15n9po">周日為感恩節後旅遊高峰，美國機場大面積延誤</a></h3>
+<p class="dek">據 BBC 新聞報道，運輸安全管理局預計周日有超過 300 萬人經過美國機場，屬感恩節假期最繁忙的一天。強風令三藩市及奧斯汀一度地面停航；紐瓦克出發延誤逾 70 分鐘，佛羅里達多個機場亦延誤。航班追蹤網站 FlightAware 顯示，截至美東時間 20:30，往來或途經美國的航班有逾 6,250 班延誤、649 班取消。</p>
+<p class="meta"><span class="outlet">BBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.com/news/articles/c6x29nl15n9po">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/">國會本周復會，12 月 11 日撥款期限將近，兩黨預期需再通過短期撥款</a></h3>
+<p class="dek">《國會山報》11 月 29 日報道，國會感恩節休會後本周復會，聯邦資金 12 月 11 日到期。兩院尚未完成全部 12 項年度撥款法案，主導議員指再通過短期繼續決議案幾乎難以避免。白宮上周向國會提交希望納入臨時撥款的增支清單，並傾向把期限延至 3 月 31 日；眾議院撥款委員會資深民主黨人德勞羅則說，就她而言希望只延伸到 2 月。民主黨內亦有聲音要求臨時撥款加入限制對伊朗戰費的文字，現任參院少數黨領袖舒默並未背書該條件。截稿時仍無新的撥款協議。</p>
+<p class="meta"><span class="outlet">《國會山報》</span><span class="lean">中間偏左</span> · <a class="src" href="https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://apnews.com/article/democrats-house-majority-election-2026-congress-721096a4d9ba2cd68683692361798cdb">民主黨周日再下一城，眾議院多數至少 258 席，為 1992 年以來最多</a></h3>
+<p class="dek">美聯社報道，北卡羅來納州民主黨人 Chuck Hubbard 周日擊敗共和黨現任議員 Virginia Foxx 後，民主黨在眾議院至少取得 258 席，為 1992 年以來最佳大選結果；較選舉日起步已淨增 44 席，比 2018 年中期多 4 席。報道指尚有 4 場眾議院選舉未有結果。</p>
+<p class="meta"><span class="outlet">美聯社</span><span class="lean">中間</span> · <a class="src" href="https://apnews.com/article/democrats-house-majority-election-2026-congress-721096a4d9ba2cd68683692361798cdb">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://apnews.com/article/trump-executive-order-congress-oversight-investigation-contractors-9546e1d7acdf3e65b654d1c5162cb0bd">特朗普以行政命令要求聯邦承包商答覆國會前先諮詢白宮</a></h3>
+<p class="dek">美聯社報道，總統特朗普周五晚公布行政命令，要求聯邦承包商及分包商在接到國會查詢時先諮詢行政當局，並扣留白宮認為屬特權的通訊，同時與白宮及相關機構協調「適當回應」；若不服從，當局警告可終止現有合約並暫停日後接政府工作。</p>
+<p class="meta"><span class="outlet">美聯社</span><span class="lean">中間</span> · <a class="src" href="https://apnews.com/article/trump-executive-order-congress-oversight-investigation-contractors-9546e1d7acdf3e65b654d1c5162cb0bd">原文</a></p>
+</article>
+</div>
+</section>
+<section class="zone" id="zone-us-finance">
+<div class="section-head">
+<p class="section-kicker">US Finance</p>
+<h2>美國金融</h2>
+</div>
+<p class="zone-sub">並讀銀行倒閉後的周一重開安排、長周末後的股市收市，以及油價對中東航運風險的反應。三者同屬風險定價，但主體分別是存戶安排、股指與能源。</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="美國金融">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="CNBC">
+<p class="ext-kicker">CNBC</p>
+<figure class="hero reveal-media">
+<img src="assets/us-finance-united-fidelity-cnbc.jpg" alt="聯合富達遭關閉，為 2024 年以來最大銀行倒閉；22 間分行周一以第一公民名義重開" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：United Fidelity Bank seized in biggest U.S. bank failure since 2024</figcaption>
+</figure>
+<h4><a href="https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html">聯合富達遭關閉，為 2024 年以來最大銀行倒閉；22 間分行周一以第一公民名義重開</a></h4>
+<p>據 CNBC 報道，美國聯邦監管機構關閉總部位於印第安納州埃文斯維爾的聯合富達銀行，指該行有可能無法應付存戶提款，是兩年多以來美國最大的銀行倒閉。聯邦存款保險公司（FDIC）表示，將由北卡羅來納州羅利的第一公民銀行承接全部存款與資產；該行在印第安納、伊利諾伊、佛羅里達、科羅拉多及美屬維爾京群島的 22 間分行，最遲於星期一以第一公民名義重開，客戶帳戶自動轉移。第一公民董事長兼行政總裁 Holding 在聲明中稱，交易在財務和策略上具吸引力，期待歡迎新客戶。截至 9 月底，聯合富達約有 59 億美元資產、54 億美元存款。貨幣監理署（OCC）周五聲明，認定該行處於「不安全或不穩健」狀態，難以繼續經營。以資產計，這是 2024 年費城共和第一銀行倒閉（當時資產約 60 億美元）以來最大個案。FDIC 估計，今次倒閉將令由銀行供款支撐的存款保險基金承擔約 18.3 億美元；受保額以 25 萬美元為限，機構稱受保存款安全。監管機構已說明屬「不安全或不穩健」，但公開稿並未詳細交代資產質素出了什麼問題，今日（11 月 30 日）正是其餘分行按計劃重開的周一。</p>
+<p class="meta"><span class="outlet">CNBC</span> · <a class="src" href="https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide text-only" role="group" aria-roledescription="投影片" aria-label="新華社">
+<p class="ext-kicker">新華社</p>
+<h4><a href="https://english.news.cn/20261128/e7f2647951c74702b56b39f34058b54e/c.html">周五美股收高，道指升 1.18%，納指升 2.31%</a></h4>
+<p>據新華社 11 月 28 日自紐約發出的英文簡訊，美國股市周五收高：道瓊斯工業平均指數升 591.99 點或 1.18%，報 50,774.94；標準普爾 500 指數升 114.71 點或 1.6%，報 7,297.49；納斯達克綜合指數升 543.7 點或 2.31%，報 24,129.5。標普 500 全部 11 個主要行業均收升，非必需消費品與科技類分別升 2.72% 及 2.23%，領漲；公用事業升幅最窄，僅 0.15%。</p>
+<p class="meta"><span class="outlet">新華社英文稿（轉述美股收市，中間）</span> · <a class="src" href="https://english.news.cn/20261128/e7f2647951c74702b56b39f34058b54e/c.html">原文</a><br>原文標題：U.S. stocks close higher</p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="CNBC">
+<p class="ext-kicker">CNBC</p>
+<figure class="hero reveal-media">
+<img src="assets/us-finance-oil-cnbc.jpg" alt="布倫特原油周五週線錄 11 月首周上漲，市場繼續消化荷姆茲海峽與沙特設施遇襲" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Oil notches first weekly gain in November on supply fears</figcaption>
+</figure>
+<h4><a href="https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html">布倫特原油周五週線錄 11 月首周上漲，市場繼續消化荷姆茲海峽與沙特設施遇襲</a></h4>
+<p>據 CNBC 報道，布倫特原油期貨周五下跌，但仍扭轉連跌三周的走勢，錄得 11 月首個周線升幅。報道把漲勢歸因於荷姆茲海峽油輪遇襲，以及沙特能源設施遇襲，加劇對中東石油出口的憂慮。布倫特收報每桶 95.44 美元，跌 1.13 美元或 1.2%，盤中曾升至 11 月 9 日以來高位，但仍未觸及 100 美元；當周約升 3%。美國西德州中質原油收報 83.08 美元，跌 60 美分或 0.7%；因感恩節假期，WTI 周四沒有結算。經紀商 Liquidity Energy 的 Schaefer 稱，中東能源設施和油輪遇襲，令供應中斷再度成為焦點。報道並提到：美軍稱周四有商船試圖突破對伊朗的封鎖後被使其失去動力；伊朗最高領袖一名顧問稱將繼續關閉荷姆茲海峽；沙特能源部稱阿美在吉贊的煉油設施周四遭拋射物擊中、一名工人死亡，部分作業暫時停止。</p>
+<p class="meta"><span class="outlet">CNBC</span> · <a class="src" href="https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html">原文</a></p>
+</article>
+</div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示CNBC"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示新華社"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示CNBC"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
+<p class="items-label">短訊 · 4則</p>
+<div class="items-grid">
+<article class="story lead">
+<h3><a href="https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html">聯儲議息定於 12 月 8 至 9 日；上周五前市場已高度定價加息</a></h3>
+<p class="dek">CNBC 11 月 25 日報道，紐約聯儲主席威廉斯認為抑制通脹仍有工作要做，該發言被視為議息前較晚的政策表態。報道引述 CME FedWatch，截至當時投資者對加息的定價約為 97%，並預期加幅為 0.25 個百分點；聯儲理事沃勒 11 月 18 日曾對 CNBC 表示，甚至可能需要加 0.5 個百分點。以上為上週數據與官員表態。</p>
+<p class="meta"><span class="outlet">CNBC</span> · <a class="src" href="https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://news.rthk.hk/rthk/ch/latest-news.htm">港台：本周美股焦點包括非農就業報告及黃仁勳出席聽證會</a></h3>
+<p class="dek">港台今早財經簡訊把本周美國市場焦點並列為非農就業報告，以及黃仁勳出席聽證會。聽證案情已在時政專題處理，本則只記錄市場日程，不重複案情。截稿時非農報告尚未公布。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/latest-news.htm">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://news.rthk.hk/rthk/ch/latest-news.htm">亞股周一早段：韓股升逾 3%，日股升約 1.5%</a></h3>
+<p class="dek">港台 08:27 簡訊報道，韓股初段升逾 3%，日股初段升約 1.5%。此為開市初段數字，收市或會不同。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/latest-news.htm">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879721-20261130.htm">數據顯示美國黑色星期五網上消費額按年增長 11%，達 131 億美元</a></h3>
+<p class="dek">港台 11 月 30 日報道，Adobe Analytics 數據顯示，美國黑色星期五網上消費額按年增長 11%，達 131 億美元，高於原本預期的 129 億美元。報道指電子產品和遊戲類銷情較強，亦有消費者利用折扣囤積清潔用品、寵物護理及個人衛生用品。Adobe 預計「網絡星期一」網上消費將按年增長 6.2%，達 151 億美元，感恩節購物季 5 日期間整體銷售額約 475 億美元。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879721-20261130.htm">原文</a></p>
+</article>
+</div>
+</section>
+<section class="zone" id="zone-hk">
+<div class="section-head">
+<p class="section-kicker">Hong Kong</p>
+<h2>港聞</h2>
+</div>
+<p class="zone-sub">並讀黎家盈隨神舟返回、青衣近油庫的三級火，以及今日開幕的國際刑警大會。三件都是過去十數小時的本地焦點，性質完全不同。</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="港聞">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="香港電台">
+<p class="ext-kicker">香港電台</p>
+<figure class="hero reveal-media">
+<img src="assets/hk-shenzhou-lai-rthk.jpg" alt="神舟二十三號返回艙在東風著陸，黎家盈出艙稱代表香港是畢生光榮" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Shenzhou-23 returns to earth in successful landing</figcaption>
+</figure>
+<h4><a href="https://news.rthk.hk/rthk/en/component/k2/1879707-20261130.htm">神舟二十三號返回艙在東風著陸，黎家盈出艙稱代表香港是畢生光榮</a></h4>
+<p>據港台英文報道，神舟二十三號返回艙周一清晨在內蒙古東風著陸場成功著陸，香港首名航天員、載荷專家黎家盈，與指令長張志遠、巴基斯坦航天員穆罕默德・澤шан・阿里一併返回，三人出艙時身體狀況良好。黎家盈出艙後說，能夠代表香港參與國家航天任務是她畢生的光榮，「衷心感謝祖國給予我圓夢的機會」；她表示這次太空之旅讓她深深感受到香港與祖國始終同心同行、血脈相連，「祖國永遠是我們最堅實的靠山」，並希望港澳青年抬頭追夢、埋頭努力。中文稿補充，她最後用廣東話說「一齊加油」。中國載人航天工程辦公室說明，返回艙在與軌道艙、推進艙分離後再入大氣層，主降落傘打開並在觸地前點燃反推發動機。央視報道，黎家盈作為載荷專家在軌約六個月，完成水稻在太空多代種植的遺傳穩定性及環境適應實驗，並在艙內操作機械臂，協助隊友修理太陽能翼和安裝空間碎片防護裝置；三人亦曾主持「天宮課堂・港澳專場」。行政長官李家超其後代表特區祝賀任務圓滿成功，感謝國家支持與信任，並稱會繼續推動香港參與國家航天科研。巴基斯坦籍阿里是首位進入天宮空間站的外籍航天員，亦是首位進入軌道的巴基斯坦人。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/en/component/k2/1879707-20261130.htm">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="香港電台">
+<p class="ext-kicker">香港電台</p>
+<figure class="hero reveal-media">
+<img src="assets/hk-tsingyi-fire-rthk.jpg" alt="青衣鐵皮貨倉三級火撲救近四小時後大致救熄，消防為附近油庫降溫" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：青衣鐵皮貨倉三級火大致救熄</figcaption>
+</figure>
+<h4><a href="https://news.rthk.hk/rthk/ch/component/k2/1879683-20261129.htm">青衣鐵皮貨倉三級火撲救近四小時後大致救熄，消防為附近油庫降溫</a></h4>
+<p>據港台報道，青衣南青南街與青衣路交界一個鐵皮貨倉周日下午發生三級火，經近四小時撲救，於晚上 9 時 26 分大致救熄。火警於下午 5 時 36 分發生，17 分鐘後升為三級，現場冒出大量濃煙、火勢猛烈；消防於晚上 7 時 09 分將火勢包圍。為防蔓延至附近油庫，消防處一度調派 19 輛消防車為油庫射水降溫，並啟動油庫水簾系統及水炮。消防表示，共動用 13 條喉及 9 隊煙帽隊灌救，沒有接獲受傷報告；警方稱接獲多宗報案，約 10 人自行疏散。政府新聞處晚間公報補充，火勢於下午 8 時 49 分受到控制，同樣寫明 10 人自行撤至安全地方、無人受傷。英文稿確認升為三級的時間為下午 5 時 53 分。港台及政府公報截稿時均未寫明起因。火場接近油庫是今次撲救的關鍵背景，但公報並未寫成油庫已經着火。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879683-20261129.htm">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="香港電台">
+<p class="ext-kicker">香港電台</p>
+<figure class="hero reveal-media">
+<img src="assets/hk-interpol-rthk.jpg" alt="國際刑警第 94 屆全體大會今日起在港舉行，約 160 個成員、740 人與會" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：國際刑警大會明在港舉行 約160成員包括66名警隊首長出席</figcaption>
+</figure>
+<h4><a href="https://news.rthk.hk/rthk/ch/component/k2/1879670-20261129.htm">國際刑警第 94 屆全體大會今日起在港舉行，約 160 個成員、740 人與會</a></h4>
+<p>據港台報道，國際刑警組織第 94 屆全體大會由 11 月 30 日起一連四日在香港舉行。發言人在開幕前夕表示，截至當時約有 160 個成員派代表出席，與會人數約 740 人，包括來自各地的 66 名警隊首長，約佔 196 個成員的八成。國際刑警能力建設與創新執行總監武英稱，大會將審議年度工作計劃和預算，並討論如何提升或推出新的警務能力。首天安排包括秘書長指導性講話，其後公布兩項新工具：追查犯罪資金的「銀色通告」，以及針對個別罪行的專項工作小組，並舉行警察首長論壇。其後還有雙邊會談和分組討論，最後一天將就多項決議表決，議題包括受侵害兒童的保護措施，以及與人工智能相關的罪行。英文稿補充，「銀色通告」是去年啟動的試點，用於追查犯罪資產。為配合大會，當局由 11 月 30 日零時 01 分至 12 月 3 日下午 5 時在全港設臨時限飛區，管制小型飛機、無人機、直升機及滑翔傘、風箏等活動，但不影響民航；灣仔會展一帶同步實施封路及部分維港水域管制。大會今日開幕，交通及限飛措施已經生效。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879670-20261129.htm">原文</a></p>
+</article>
+</div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示香港電台"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示香港電台"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示香港電台"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
+<p class="items-label">短訊 · 5則</p>
+<div class="items-grid">
+<article class="story lead">
+<h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879665-20261129.htm">勞工處即日起特別巡查大型棚架維修地盤</a></h3>
+<p class="dek">屯門利通工業大廈棚網火警後，消防懷疑由煙頭引起。勞工及福利局局長孫玉菡表示高度關注、將從嚴執法；勞工處由 11 月 30 日起對設有大型棚架的維修工程展開特別巡查。保安局局長鄧炳強稱初步調查發現棚網檢驗合格，會再進一步檢查。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879665-20261129.htm">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879685-20261129.htm">筲箕灣滙豐櫃員機疑被加裝讀卡晶片及微型攝影機</a></h3>
+<p class="dek">警方周日下午接報，筲箕灣道 306 至 310 號滙豐銀行一部自動櫃員機發現異常裝置。據了解，該機早上約 9 時半發出異常活動警報，職員檢查後發現機內多了一個額外讀卡晶片，鍵盤上方有微型攝影機。案件列「有犯罪或不誠實意圖而取用電腦」，由東區重案組跟進。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879685-20261129.htm">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879681-20261129.htm">富衛香港：部分網上平台功能出現未經授權活動，涉若干個人資料</a></h3>
+<p class="dek">富衛香港表示，上周二偵測到部分網上平台功能出現未經授權活動，涉及若干個人資料。公司已關閉或隔離受影響功能，終止未經授權存取，並加強監察及展開數碼鑑證調查，將通知受影響客戶及銷售人員；業務、保單及服務維持正常。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879681-20261129.htm">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879710-20261130.htm">龍翔道近坪石邨致命交通意外，74 歲的士司機不治</a></h3>
+<p class="dek">近清晨 5 時，74 歲的士司機與 31 歲電單車司機沿龍翔道東行近坪石邨，的士司機與乘客討論路線時停下，尾隨電單車收掣不及相撞；的士司機下車協助時，另一架的士疑收掣不及撞到兩人。74 歲司機傷重，送聯合醫院後不治；電單車司機腳部受傷。兩名的士司機均通過酒精測試。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879710-20261130.htm">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.info.gov.hk/gia/general/202611/27/P2026112700184.htm">中九龍繞道九龍灣段 12 月 6 日通車，全日劃一收費 8 元</a></h3>
+<p class="dek">運輸及物流局局長陳美寶周日表示，中九龍繞道（九龍灣段）全日劃一收費 8 元，以平衡交通流量。政府早前公布該段將於 12 月 6 日早上 7 時通車，六號幹線隨即全線啟用，收費以易通行收取。</p>
+<p class="meta"><span class="outlet">香港電台／政府新聞公報</span> · <a class="src" href="https://www.info.gov.hk/gia/general/202611/27/P2026112700184.htm">原文</a></p>
+</article>
+</div>
+</section>
+<section class="zone" id="zone-uk-eu">
+<div class="section-head">
+<p class="section-kicker">UK &amp; Europe</p>
+<h2>英國＋歐洲</h2>
+</div>
+<p class="zone-sub">並讀西班牙選後的權力交替前景、阿爾巴尼亞持續示威，以及英國對歐關係的公投紅線。三件都在歐洲，但國家與爭端不同。</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="英國＋歐洲">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="《衛報》">
+<p class="ext-kicker">《衛報》</p>
+<figure class="hero reveal-media">
+<img src="assets/eu-spain-guardian.jpg" alt="西班牙右翼取得過半席次，桑切斯時代走向終結" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Spain’s rightwing parties win majority, ending Sánchez era</figcaption>
+</figure>
+<h4><a href="https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory">西班牙右翼取得過半席次，桑切斯時代走向終結</a></h4>
+<p>據《衛報》報道，西班牙首相桑切斯押注提前大選，結果讓保守派人民黨及極右翼呼聲黨取得足夠席次，極右翼有望自佛朗哥獨裁結束以來首次進入西班牙中央政府。桑切斯在 10 月因人民黨、呼聲黨及加泰羅尼亞獨立派一起黨否決其房屋法案而宣布提前選舉，並把投票日說成進步力量與反動力量的抉擇。截至周日午夜，在逾 99.5% 選票已點算的情況下，人民黨預計獲 132 席，工人社會黨 116 席，呼聲黨 52 席，左翼廣泛陣線 10 席；右翼合計 184 席，已超過國會 350 席中的 176 席多數門檻。報道其後附上的內政部圖表（點算約 99.97%）亦列人民黨 132 席、工人社會黨 116 席、呼聲黨 52 席，並單列納瓦拉人民聯盟（UPN-PP）2 席。BBC 記者其後寫道，連同納瓦拉這個小盟友，右翼可湊得 186 席，即領先 10 席。人民黨領袖費霍在總部前稱「巨大勝利伴隨巨大責任」，承諾為所有西班牙人執政，並制止人群高喊要把桑切斯「關進監獄」。呼聲黨領袖阿巴斯卡爾稱「任務完成」。桑切斯承認落敗，形容這是「悲傷的夜晚」，並說進步陣營「不夠強大」。特朗普稱結果是「好消息」，並說桑切斯「幹得很糟糕，活該落敗」。BBC 直播摘要指投票率超過 78%，是數十年來最高。右翼過半是計席結果，聯合政府尚未組成。</p>
+<p class="meta"><span class="outlet">《衛報》</span><span class="lean">偏左</span> · <a class="src" href="https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide text-only" role="group" aria-roledescription="投影片" aria-label="Euronews">
+<p class="ext-kicker">Euronews</p>
+<h4><a href="https://www.euronews.com/2026/11/29/protests-continue-in-tirana-as-violent-clashes-broke-out-between-police-and-protesters">阿爾巴尼亞首都示威持續，警方以催淚氣體與水炮驅散投擲燃燒彈的人群</a></h4>
+<p>據 Euronews 報道，阿爾巴尼亞首都地拉那的反政府示威持續，警方使用催淚氣體和水炮，驅趕投擲石塊和汽油彈（Molotov）的示威者。周六的集會適逢阿爾巴尼亞宣布獨立 114 周年，有人從各地甚至海外趕赴地拉那；衝突持續至深夜，蒙面人士投擲石塊和汽油彈，並破壞政府建築物。衛生部表示，包括警員、示威者、記者和旁觀者在內，共有 61 人接受治療，其中 5 人仍留院。報道指，這輪示威始於 5 月底，最初是反對阿爾巴尼亞南部一項大型豪華旅遊開發，該項目與美國總統特朗普女婿庫什納創辦的投資公司有關；其後學生就教育和生活水平加入抗議，訴求擴大至要求總理拉馬下台。</p>
+<p class="meta"><span class="outlet">Euronews</span><span class="lean">中間</span> · <a class="src" href="https://www.euronews.com/2026/11/29/protests-continue-in-tirana-as-violent-clashes-broke-out-between-police-and-protesters">原文</a><br>原文標題：Protests continue in Tirana as violent clashes broke out between police and protesters</p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="《日本時報》">
+<p class="ext-kicker">《日本時報》</p>
+<figure class="hero reveal-media">
+<img src="assets/eu-burnham-japantimes.jpg" alt="伯恩漢稱不經公投不能再加入歐盟，據報令部分閣僚感到突然" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Burnham’s Europe plan still taking shape as Brexit rivals circle</figcaption>
+</figure>
+<h4><a href="https://www.japantimes.co.jp/news/2026/11/29/world/politics/burnham-europe-plan-brexit/">伯恩漢稱不經公投不能再加入歐盟，據報令部分閣僚感到突然</a></h4>
+<p>據《日本時報》11 月 29 日轉載彭博的報道，英國首相伯恩漢上周在國會表示，英國若不再經公投就不能重新加入歐盟，此語令部分部長和政府官員感到意外。報道引述知情人士稱，高層雖討論過歐洲議題，不少人也認為一旦走到那一步公投將難以避免，但他們並不覺得已作出最終決定，直至首相在下院宣布。批評者認為，這顯示工黨在歐洲問題上仍缺一套完整策略，而支持脫歐的力量亦正重新動員。伯恩漢在下院的原話，較早前已由 BBC 報道：保守黨議員詹金斯要求他明確保證，任何首相若不經公投就把英國再帶入歐盟都是「不可想像」，伯恩漢答「是，那會是不可想像的」。他同時強調，新協議是「務實做法」，「不是任何事情的前奏」，「沒有固定終點」。</p>
+<p class="meta"><span class="outlet">《日本時報》（轉載彭博）</span><span class="lean">中間</span> · <a class="src" href="https://www.japantimes.co.jp/news/2026/11/29/world/politics/burnham-europe-plan-brexit/">原文</a></p>
+</article>
+</div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示《衛報》"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示Euronews"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示《日本時報》"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
+<p class="items-label">短訊 · 5則</p>
+<div class="items-grid">
+<article class="story lead">
+<h3><a href="https://www.bbc.com/news/articles/c60rk0kgxklzo">希臘官員：周五以來約 2,000 名移民乘船抵達克里特島</a></h3>
+<p class="dek">據 BBC 新聞報道，希臘官員表示，自周五以來約有 2,000 名移民乘小船從北非抵達克里特島。移民及庇護部長 Plevris 周日稱，這是年內最嚴峻的一輪入境潮。海岸衛隊表示，克里特及加夫多斯附近有逾 1,000 人獲救，加夫多斯周六尋回兩具遺體。當地接待設施不勝負荷，部分人被安排到伊拉克利翁體育館暫住。</p>
+<p class="meta"><span class="outlet">BBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.com/news/articles/c60rk0kgxklzo">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.com/news/articles/c6y97n9ypqzzo">改革英國黨諾福克郡議會領袖周日被本黨表決撤換</a></h3>
+<p class="dek">據 BBC 報道，改革英國黨籍的諾福克郡議會領袖 David Bick，在周日晚緊急會議上失去本黨不信任投票，因而卸任黨團領袖。事件發生在他主導聘任、年薪 21.5 萬英鎊的行政總監 Dennis Bacon 周五被停職僅 81 日之後。黨團聲明由副手 Robin Hunter-Clarke 暫代，直至另選新領袖；Bick 向 BBC 表示不予置評。議會未公布停職原因。</p>
+<p class="meta"><span class="outlet">BBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.com/news/articles/c6y97n9ypqzzo">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo">國際能源署署長警告：若歐洲嚴冬，能源價格可能再升</a></h3>
+<p class="dek">據 BBC 11 月 29 日報道，國際能源署署長比羅爾在周日節目表示，若歐洲出現嚴冬，能源價格可能「更高」。他認為難以想像全球能源體系回到伊朗戰爭之前的狀態，並稱前景首先取決於荷姆茲海峽能否以市場信服的方式重開。報道指，英國數百萬家庭 2027 年 1 月能源帳單將因批發氣價上升而上調 26%；Ofgem 價格上限所用的近三個月批發氣價升 33%。</p>
+<p class="meta"><span class="outlet">BBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.com/news/articles/cke893p1zz86o">自民黨促限制智慧眼鏡銷售，指須在聖誕檔期前行動</a></h3>
+<p class="dek">據 BBC 報道，英國自民黨促請政府限制配備鏡頭的智慧眼鏡銷售，「以免太遲」，並主張原則上只售予盲人或弱視人士。該黨文化事務發言人 Anna Sabine 呼籲聖誕購物潮前採取行動。內政部回應稱，須權衡效益與傷害，正審慎考慮可能措施。</p>
+<p class="meta"><span class="outlet">BBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.com/news/articles/cke893p1zz86o">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o">英格蘭流感入院一周急升近八成，衛生官員促高危群組接種</a></h3>
+<p class="dek">據 BBC 11 月 26 至 27 日報道，英國衛生安全局稱，英格蘭流感入院率過去一周急升近 80%，屬新冠疫情前以來這個時段的最高水平。65 歲及以上接種率剛低於 68%，低於往年同期；65 歲以下臨床高危群組截至 11 月 22 日只有 34% 已接種。</p>
+<p class="meta"><span class="outlet">BBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o">原文</a></p>
+</article>
+</div>
+</section>
+<section class="zone" id="zone-intl-soc">
+<div class="section-head">
+<p class="section-kicker">World</p>
+<h2>國際社會</h2>
+</div>
+<p class="zone-sub">並讀荷姆茲海峽通航爭拗、以色列組閣僵局，以及紅海／沙特方向的胡塞衝突。三線都與中東安全有關，但戰場與行為者不同，宜分則。</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="國際社會">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="ABC News">
+<p class="ext-kicker">ABC News</p>
+<figure class="hero reveal-media">
+<img src="assets/world-hormuz-abc.jpg" alt="伊朗革命衛隊稱再有油輪在荷姆茲海峽觸雷；美軍否認海峽已關閉" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Iran live updates: IRGC Navy claims 2 tankers hit mines in Strait of Hormuz</figcaption>
+</figure>
+<h4><a href="https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648">伊朗革命衛隊稱再有油輪在荷姆茲海峽觸雷；美軍否認海峽已關閉</a></h4>
+<p>據美國廣播公司新聞報道，伊朗伊斯蘭革命衛隊海軍周日聲稱，再有兩艘油輪在荷姆茲海峽觸雷，發生「劇烈爆炸和火災」：一艘在阿曼哈 Sab 港以北，另一艘在海峽東部。伊朗陸軍總司令哈塔米周六表示，在美國接受伊朗的和平條件之前，德黑蘭將繼續限制經荷姆茲海峽的航運，並把所謂關閉海峽稱為「神聖而堅定的任務」。美國中央司令部多次拒絕伊朗已關閉這條水道的說法，指船運在美方保護下繼續通行，同時維持對伊朗波斯灣及阿曼灣港口的封鎖。報道回顧，美以今年 2 月聯合打擊伊朗後，雙方 6 月曾簽署旨在結束戰爭的諒解備忘錄，但談判仍然停滯；戰鬥未回到開戰初期的烈度，但雙方持續互擊。稿件配有 11 月 28 日衛星影像，顯示阿曼沿岸附近有船隻起火。以上為伊朗軍方聲明與美軍反駁；觸雷是否屬實、船籍與傷亡截稿時仍應以各方說法並列，未見由中立調查確認「海峽已經關閉」。</p>
+<p class="meta"><span class="outlet">ABC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="BBC News">
+<p class="ext-kicker">BBC News</p>
+<figure class="hero reveal-media">
+<img src="assets/world-israel-bbc.jpg" alt="內塔尼亞胡與艾森科特會談後，報道指暫無進一步談判" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Israeli leadership rivals discuss differences but no more talks planned, reports say</figcaption>
+</figure>
+<h4><a href="https://www.bbc.co.uk/news/articles/c862pnqlx73wo">內塔尼亞胡與艾森科特會談後，報道指暫無進一步談判</a></h4>
+<p>據 BBC 報道，以色列看守總理內塔尼亞胡與反對派領袖艾森科特周日舉行會談，試圖彌合「重大分歧」，但其后報道指雙方暫無進一步談判。利庫德集團與艾森科特所屬中間派 Yashar 黨的聯合聲明稱，兩人進行了「務實」討論，探討組成全國團結政府的可能。希伯來媒體則報道，分歧仍然嚴重，並決定不再安排談判團隊續會。10 月選舉後，內塔尼亞胡陣營獲 53 席，艾森科特的四黨聯盟獲 48 席，均未達國會 120 席的過半。內塔尼亞胡周六在社交平台提出輪流擔任總理、且不含阿拉伯政黨的方案，並稱同意讓艾森科特先任總理、自己先任替代總理，但未說明任期長短。艾森科特其後邀請對方進行「真正而加速的談判」。報道引述《国土报》消息稱，艾森科特改為先與其聯盟內政黨繼續組閣，同時為利庫德日後加入留有空間。總統赫佐格在選舉後把組閣任務交予艾森科特，期限為 12 月 6 日。艾森科特已與兩黨達成一定協議，但如何對待阿拉伯政黨、以及與超正統派談判，仍是障礙。兩條阿拉伯政黨聯盟今屆共獲 19 席，影響力上升，但絕大多數猶太政黨選前已表明不與之聯合組閣。</p>
+<p class="meta"><span class="outlet">BBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.co.uk/news/articles/c862pnqlx73wo">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="BBC News">
+<p class="ext-kicker">BBC News</p>
+<figure class="hero reveal-media">
+<img src="assets/world-houthi-bbc.jpg" alt="胡塞武裝稱襲擊吉達港及沙特燃氣設施；聯軍稱打擊拉斯伊薩並攔截三枚巡航導彈" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Houthis say they targeted Saudi gas facilities and port of Jeddah</figcaption>
+</figure>
+<h4><a href="https://www.bbc.com/news/articles/cmx2rd4glgy0o">胡塞武裝稱襲擊吉達港及沙特燃氣設施；聯軍稱打擊拉斯伊薩並攔截三枚巡航導彈</a></h4>
+<p>據 BBC 報道，也門胡塞武裝稱襲擊了沙特吉達港、東部產油區的燃氣設施及其他目標。沙特方面截稿時未確認遇襲或損失；由沙特主導的聯軍則表示，已打擊荷台達拉斯伊薩港的胡塞目標，並攔截三枚巡航導彈。胡塞軍事發言人薩里在社交平台稱，行動是回應「沙特對也門的侵略」及其「針對民用設施的罪行」。聯軍發言人馬利基則稱，部隊打擊拉斯伊薩五個目標，以及另外 19 個與胡塞發射導彈和無人機關聯的目標，以回應「胡塞民兵企圖襲擊平民和民用基礎設施」，其後又稱攔截了三枚巡航導彈。報道指，胡塞近期奪取紅海南部曼德海峽附近領土，政府軍撤往亞丁；自荷姆茲海峽因美以與伊朗戰爭而實質受阻後，沙特更多依賴紅海出口石油，胡塞推進曾推高油價。聯合國估計，隨著戰事升級，近 33 萬人在也門流離失所，據報已有數百人死亡。沙特是否證實國內設施受損，截稿時仍未見官方確認。</p>
+<p class="meta"><span class="outlet">BBC News</span><span class="lean">中間偏左</span> · <a class="src" href="https://www.bbc.com/news/articles/cmx2rd4glgy0o">原文</a></p>
+</article>
+</div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示ABC News"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示BBC News"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示BBC News"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
+<p class="items-label">短訊 · 3則</p>
+<div class="items-grid">
+<article class="story lead">
+<h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879690-20261130.htm">烏克蘭稱打擊俄軍後勤倉庫及薩馬拉州氮肥廠</a></h3>
+<p class="dek">港台引述烏克蘭武裝部隊總參謀部稱，當地周六晚至周日凌晨，國防軍打擊頓涅茨克地區中部、盧甘斯克地區的俄軍後勤倉庫，受損情況仍在核實，並在布良斯克州打擊為前線運送燃油的 3 輛油罐車。國防部情報總局又稱，周日以長程無人機襲擊薩馬拉州古比雪夫氮肥廠，廠房遇襲後發生數次爆炸並起火。以上為烏方聲明，俄方損失與傷亡截稿時不以單方說法寫成已確認。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879690-20261130.htm">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879722-20261130.htm">中方宣布：金正恩應習近平邀請將對中國進行國事訪問</a></h3>
+<p class="dek">港台今早報道，中共中央對外聯絡部發言人宣布，應中共中央總書記、國家主席習近平邀請，朝鮮勞動黨總書記、國務委員長金正恩將對中國進行國事訪問。公告未公布具體日期與行程。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879722-20261130.htm">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1879624-20261129.htm">美國主導「和平委員會」加沙代表據報促以色列落實停火</a></h3>
+<p class="dek">港台引述《以色列時報》報道，美國主導「和平委員會」的加沙高級代表姆拉德諾夫去信以色列看守總理內塔尼亞胡，要求嚴格履行特朗普提出的結束加沙戰事「20 點計劃」，以及 2025 年 10 月簽署的停火條款，並指執行進度嚴重滯後。報道亦提到，特朗普女婿庫什納日前曾警告，若以色列繼續阻撓有關計劃，將面臨淪為「全球棄兒」的風險。</p>
+<p class="meta"><span class="outlet">香港電台</span> · <a class="src" href="https://news.rthk.hk/rthk/ch/component/k2/1879624-20261129.htm">原文</a></p>
+</article>
+</div>
+</section>
+<section class="zone" id="zone-world-hot">
+<div class="section-head">
+<p class="section-kicker">Global</p>
+<h2>全球熱門</h2>
+</div>
+<p class="zone-sub">並讀台灣地方選舉結果、美國流行文化的一則訃聞，以及海牙對杜特爾特的開審。三件都是過去一日的全球頭條，彼此無直接關係。本區只收其他六區未提及的事。</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="全球熱門">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="中央社">
+<p class="ext-kicker">中央社</p>
+<figure class="hero reveal-media">
+<img src="assets/global-taiwan-cna.jpg" alt="台灣九合一：六都議會民進黨席次超前，國民黨在全國議會仍居第一" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：DPP leads in major cities' council seats, KMT ahead nationwide</figcaption>
+</figure>
+<h4><a href="https://focustaiwan.tw/politics/202611290010">台灣九合一：六都議會民進黨席次超前，國民黨在全國議會仍居第一</a></h4>
+<p>據中央社英文「Focus Taiwan」11 月 29 日報道，在周六舉行的地方公職人員選舉中，執政黨民進黨在六個直轄市議會議席總和上超過國民黨，但國民黨在全國 22 縣市議會仍是第一大黨。中選會數字顯示，國民黨全國議席較 2022 年少 23 席，現為 344 席；民進黨增加 31 席，現為 309 席。在台北、新北、桃園、台中、台南、高雄六都，民進黨共 166 席，國民黨 157 席。民眾黨全國增加到 34 席，其中六都 15 席；無黨籍人士全國獲 220 席。台北、新北、台南三市議會都沒有單一政黨過半：台北 61 席中國民黨 28、民進黨 23、民眾黨 6；新北 68 席中民進黨 31、國民黨 30、民眾黨 3、無黨籍 4；台南 57 席中民進黨 26、國民黨 15，民眾黨取得該市首席。</p>
+<p class="meta"><span class="outlet">中央社《Focus Taiwan》</span> · <a class="src" href="https://focustaiwan.tw/politics/202611290010">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="BBC News">
+<p class="ext-kicker">BBC News</p>
+<figure class="hero reveal-media">
+<img src="assets/global-mike-love-bbc.jpg" alt="海灘男孩聯合創始人、主音 Mike Love 逝世，享年 85 歲" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：The Beach Boys co-founder Mike Love dies aged 85</figcaption>
+</figure>
+<h4><a href="https://www.bbc.com/news/articles/cw0k6n23453jo">海灘男孩聯合創始人、主音 Mike Love 逝世，享年 85 歲</a></h4>
+<p>據 BBC 報道，海灘男孩聯合創始人、主音 Mike Love 逝世，享年 85 歲，由其公關確認。聲明指他於周六傍晚在家人陪伴下去世，未公布死因，但指他近月健康一直有問題。Love 1961 年在加州與表兄弟（包括布賴恩・威爾遜）及友人組成樂隊，是唯一貫穿各時期的成員，並為《California Girls》《Good Vibrations》《I Get Around》等經典作品共同撰詞。樂隊網站稱全球唱片銷量逾 1 億張。聲明稱他是「美國文化偶像」，將因才華及對後代音樂人的啟發而被記住。其子在 Instagram 引用樂隊名曲《God Only Knows》向父親致意；長期與樂隊合作的約翰・斯塔莫斯說，「愛一個人深到如此痛，是一種榮幸」。Love 1990 年代曾起訴布賴恩・威爾遜，以爭取數十首歌的詞曲署名；他其後取得以樂隊名義巡演的獨家權利，並與 Jardine 等成員有法律爭議。2012 年，他曾與布賴恩・威爾遜、Jardine 重組錄製專輯並巡演。Dennis Wilson、Carl Wilson 已分別於 1983 年及 1998 年去世。BBC 首頁亦把這則訃聞列為國際要聞。</p>
+<p class="meta"><span class="outlet">BBC News</span> · <a class="src" href="https://www.bbc.com/news/articles/cw0k6n23453jo">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="BBC News">
+<p class="ext-kicker">BBC News</p>
+<figure class="hero reveal-media">
+<img src="assets/global-duterte-bbc.jpg" alt="杜特爾特被控反人類罪，國際刑事法院訂於今日在海牙開審" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Former Philippines president Rodrigo Duterte's murder trial re-opens memories of violent drug war</figcaption>
+</figure>
+<h4><a href="https://www.bbc.com/news/articles/cqlym41jnezgo">杜特爾特被控反人類罪，國際刑事法院訂於今日在海牙開審</a></h4>
+<p>據 BBC 報道，國際刑事法院訂於星期一開審菲律賓前總統杜特爾特，控罪為反人類罪，與他任內反毒品行動中數千名疑似毒販被槍殺有關；許多家屬稱親人並非毒販。現年 81 歲的杜特爾特被控三項謀殺及企圖謀殺罪。他的支持者仍認為他不該出現在海牙，並指責現任馬科斯政府把人送交外國法庭是出賣主權；死者家屬則視開審為多年來在國內得不到的交代。報道訪問了失蹤七年、當年 15 歲女兒的母親，以及 2017 年被警方槍殺的 17 歲少年 Kian 的叔叔；後者是少數完成調查並有三名警員被定罪的案件。國際刑事法院 11 月 27 日公告確認：案件於 2026 年 11 月 30 日海牙時間上午 10 時（香港時間下午 5 時）在第三審判庭開審，指控涵蓋 2011 年 11 月 1 日至 2019 年 3 月 16 日在菲律賓發生、被指針對平民的廣泛而有系統攻擊。當日法官會先確認被告是否理解控罪，並詢問他認罪與否，其後聽取檢辯及被害人律師開場陳述，再傳召檢方第一名證人。截稿時（香港上午）開庭尚未開始。</p>
+<p class="meta"><span class="outlet">BBC News</span> · <a class="src" href="https://www.bbc.com/news/articles/cqlym41jnezgo">原文</a></p>
+</article>
+</div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示中央社"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示BBC News"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示BBC News"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
+<p class="items-label">短訊 · 3則</p>
+<div class="items-grid">
+<article class="story lead">
+<h3><a href="https://www.bbc.com/news/articles/c6174pld80rko">哈利・斯泰爾斯墨爾本演唱會有觀眾從露台墮下，情況穩定</a></h3>
+<p class="dek">據 BBC 報道，周六晚哈利・斯泰爾斯在墨爾本 Marvel Stadium 演唱會結束後，一名年輕女子爬上露台欄杆拍照時失平衡，墮下數米落到一排座位，其後送院，上身及下身受傷，情況穩定。急救人員於當地時間周六 23:00 接報。這是他墨爾本四場演出的第二場。目擊者向 7News 形容現場有人尖叫。</p>
+<p class="meta"><span class="outlet">BBC News</span> · <a class="src" href="https://www.bbc.com/news/articles/c6174pld80rko">原文</a> · <a class="src" href="https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium">《衛報》原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.com/news/articles/cwkgr7k8e82mo">根西島沙灘尋回 29 年前貨櫃落海的樂高八爪魚</a></h3>
+<p class="dek">據 BBC 報道，Adam Bailey 於 11 月 22 日在根西島西岸 Portinfer 沙灘尋獲一隻黑色樂高八爪魚。報道稱這是 1997 年貨櫃輪 Tokio Express 在康沃爾附近落海、約 500 萬件樂高零件中較受尋寶人追捧的一款；當年貨櫃約有 4,200 隻黑色八爪魚，29 年後仍有人尋獲。</p>
+<p class="meta"><span class="outlet">BBC News</span> · <a class="src" href="https://www.bbc.com/news/articles/cwkgr7k8e82mo">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.cbc.ca/news/politics/supreme-court-decison-bill-21-9.7437512">加拿大最高法院裁定魁北克世俗主義法大致合憲</a></h3>
+<p class="dek">據 CBC 11 月 27 日報道，加拿大最高法院以 4 比 3 裁定魁北克禁止部分公職人員在職務上佩戴宗教標誌的《21 號法案》大致合憲，並認為該省使用聯邦權利憲章「不論條款」恰當；七名聽審法官一致認為，該法不能適用於省議會民選議員，否則會侵害民主權利。首相卡尼當日表示，將研究裁決在魁北克以外的更廣泛影響。</p>
+<p class="meta"><span class="outlet">CBC News</span> · <a class="src" href="https://www.cbc.ca/news/politics/supreme-court-decison-bill-21-9.7437512">原文</a></p>
+</article>
+</div>
+</section>
+<section class="zone" id="zone-epl">
+<div class="section-head">
+<p class="section-kicker">Premier League</p>
+<h2>體育英超</h2>
+</div>
+<p class="zone-sub">並讀榜首對賽的爭議與積分，南岸球隊的連勝，以及墨爾西塞德打吡。三場都是周日完場的不同比賽。周一（11 月 30 日）沒有英超賽事。</p>
+<div class="carousel" data-carousel>
+<div class="carousel-viewport" tabindex="0" role="region" aria-roledescription="輪播" aria-label="體育英超">
+<div class="carousel-track">
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="法新社">
+<p class="ext-kicker">法新社</p>
+<figure class="hero reveal-media">
+<img src="assets/pl-arsenal-city-afp.jpg" alt="阿仙奴 2:2 曼城：馬雷斯卡要求裁判機構就 Gyokeres 手球判罰道歉" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Man City boss Maresca demands apology over Gyokeres handball row</figcaption>
+</figure>
+<h4><a href="https://www.france24.com/en/live-news/20261129-man-city-boss-maresca-demands-apology-over-gyokeres-handball-row">阿仙奴 2:2 曼城：馬雷斯卡要求裁判機構就 Gyokeres 手球判罰道歉</a></h4>
+<p>據法新社發、France 24 刊出的報道，曼城主帥馬雷斯卡在周日與領頭羊阿仙奴 2:2 賽後表示，等待裁判管理機構就比賽末段未有判罰 Gyokeres 手球一事道歉。他提到，對陣曼聯後裁判機構曾經道歉，「我們現在就等他們是否道歉」。他認為近四五場有太多「奇怪或不走運」的判決，除了今場被他稱為應判的十二碼、對多庫犯規應出的紅牌，以及他們認為有問題的失球外，還提起早前對白禮頓鄧克的十二碼爭議。阿仙奴主帥阿爾特塔則說，當場很難判斷，「希望裁判做了正確決定」。報道指，曼城仍落後阿仙奴 6 分，近五場聯賽未勝，同時仍在等候一項涉及英超財政規則的裁決上訴；馬雷斯卡接替瓜迪奧拉後強調這是「一個過程」，「四五個月不會突然變得穩定」。主裁判是 John Brooks。阿仙奴官網賽後報道補充完場比分的經過：哈蘭德先開紀錄，夏維茨 Mo 頭球扳平，恩佐・費爾南德斯再超前，添比在 82 分鐘由角落球後進球追平；補時居爾迪奧爾頭球碰到 Gyokeres 的手，VAR 之後維持不判十二碼。阿仙奴官網亦確認，賽後他們仍以 6 分領先榜首。</p>
+<p class="meta"><span class="outlet">法新社／France 24</span> · <a class="src" href="https://www.france24.com/en/live-news/20261129-man-city-boss-maresca-demands-apology-over-gyokeres-handball-row">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="Sky Sports">
+<p class="ext-kicker">Sky Sports</p>
+<figure class="hero reveal-media">
+<img src="assets/pl-bournemouth-sky.jpg" alt="般尼茅夫作客 2:1 擊敗富咸，跨所有賽事連勝 11 場" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Fulham 1-2 Bournemouth: Super-subs Alex Scott and Justin Kluivert combine to give Cherries eleventh straight win</figcaption>
+</figure>
+<h4><a href="https://www.skysports.com/football/fulham-vs-bournemouth/559558">般尼茅夫作客 2:1 擊敗富咸，跨所有賽事連勝 11 場</a></h4>
+<p>據 Sky Sports 報道，般尼茅夫周日在卡文農舍球場 2:1 擊敗富咸，跨所有賽事的連勝延伸至 11 場，上次落敗是 10 月 10 日。主隊隊長巴西在中場附近猶豫，被對手斷球後由 Rayan 推進，Evanilson 傳給泰維尼亞，後者在第 21 分鐘先開紀錄。七分鐘後，Truffet 在禁區內絆倒 King，文尼斯主射十二碼入網扳平。下半場開場不久，Kroupi 一度以為破門，但 VAR 以 Rayan 越位在先而取消。第 62 分鐘，替補上場僅 107 秒的史葛與古維特配合，由古維特打入致勝球。古維特其後在補時 6 分鐘被罰下。現場觀眾 27,331 人。BBC Sport 分析稿指，般尼茅夫在約六周前仍在尋求本季首場聯賽勝仗，現已升至第五，並開始被視為有機會爭入歐冠；主帥是馬可・羅斯。官方程式亦以「第 11 場連勝」為題報道。</p>
+<p class="meta"><span class="outlet">Sky Sports</span> · <a class="src" href="https://www.skysports.com/football/fulham-vs-bournemouth/559558">原文</a></p>
+</article>
+<article class="ext-feature carousel-slide" role="group" aria-roledescription="投影片" aria-label="BBC Sport">
+<p class="ext-kicker">BBC Sport</p>
+<figure class="hero reveal-media">
+<img src="assets/pl-everton-liverpool-bbc.jpg" alt="愛華頓 1:1 利物浦：伊勞拉的球隊被指需要一次「現實檢驗」" loading="lazy" referrerpolicy="no-referrer">
+<figcaption>外稿配圖。原文標題：Analysis: Reality check for Iraola</figcaption>
+</figure>
+<h4><a href="https://www.bbc.com/sport/football/articles/cqy0e4y74lexo">愛華頓 1:1 利物浦：伊勞拉的球隊被指需要一次「現實檢驗」</a></h4>
+<p>據 BBC Sport 首席足球記者麥克納爾蒂的賽後分析，利物浦主帥伊勞拉一直對球隊近期熱潮保持謹慎，而這場墨爾西塞德打吡說明原因。利物浦此前剛 4:0 大勝曼聯，並在歐冠輕取布魯日，但在這場更高強度的比賽中，伊薩克與維茨都得不到那些比賽中的空間，耗資 1.23 億英鎊引進的邊鋒巴爾科拉亦表現沉悶。分析問，利物浦是否在早段領先後掉以輕心；他們其後傳球變得鬆散，並難以應付愛華頓中場的能量與壓迫，只能接受平局，「而這大致是他們應得的結果」。BBC 賽事直播標題寫明：Jeremie Frimpong 的烏龍球令愛華頓迫和。BBC Sport 賽果頁確認完場比分為愛華頓 1:1 利物浦。</p>
+<p class="meta"><span class="outlet">BBC Sport</span> · <a class="src" href="https://www.bbc.com/sport/football/articles/cqy0e4y74lexo">原文</a></p>
+</article>
+</div>
+</div>
+<div class="carousel-controls">
+<button type="button" class="carousel-btn carousel-prev" aria-label="上一則">‹</button>
+<div class="carousel-dots"><button type="button" class="carousel-dot" aria-current="true" aria-label="顯示法新社"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示Sky Sports"></button><button type="button" class="carousel-dot" aria-current="false" aria-label="顯示BBC Sport"></button></div>
+<button type="button" class="carousel-btn carousel-next" aria-label="下一則">›</button>
+</div>
+</div>
+<p class="items-label">短訊 · 5則</p>
+<div class="items-grid">
+<article class="story lead">
+<h3><a href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">紐卡素作客 1:0 擊敗白禮頓</a></h3>
+<p class="dek">周日英超，白禮頓主場 0:1 負於紐卡素，賽果頁顯示完場。</p>
+<p class="meta"><span class="outlet">BBC Sport</span> · <a class="src" href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">侯城作客 3:2 擊敗水晶宮</a></h3>
+<p class="dek">周日英超，水晶宮主場 2:3 不敵侯城，賽果頁顯示完場。</p>
+<p class="meta"><span class="outlet">BBC Sport</span> · <a class="src" href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">熱刺作客 2:0 擊敗新特蘭</a></h3>
+<p class="dek">周日英超，新特蘭主場 0:2 負於熱刺，賽果頁顯示完場。</p>
+<p class="meta"><span class="outlet">BBC Sport</span> · <a class="src" href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">周六曼聯主場 0:4 負於布倫特福德</a></h3>
+<p class="dek">BBC 賽果頁確認，11 月 28 日曼聯主場 0:4 不敵布倫特福德。此為過去 24 至 36 小時內的完場結果，與周日其他比賽分開處理。</p>
+<p class="meta"><span class="outlet">BBC Sport</span> · <a class="src" href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">原文</a></p>
+</article>
+<article class="story">
+<h3><a href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">周六列斯聯主場 3:0 擊敗考文垂</a></h3>
+<p class="dek">BBC 賽果頁確認，11 月 28 日列斯聯主場 3:0 勝考文垂。</p>
+<p class="meta"><span class="outlet">BBC Sport</span> · <a class="src" href="https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2026-11">原文</a></p>
+</article>
+</div>
+</section>
+</main>
+  <footer class="site-foot">今日要聞 · 七區日報 · 2026年11月30日<br>專題據所引外稿編譯，並附原文連結。</footer>
+</div>
+<script>
+(function () {
+  document.querySelectorAll("[data-carousel]").forEach(function (root) {
+    var viewport = root.querySelector(".carousel-viewport");
+    var slides = Array.prototype.slice.call(root.querySelectorAll(".carousel-slide"));
+    var prev = root.querySelector(".carousel-prev");
+    var next = root.querySelector(".carousel-next");
+    var dots = Array.prototype.slice.call(root.querySelectorAll(".carousel-dot"));
+    if (!viewport || !slides.length) return;
+
+    function currentIndex() {
+      var left = viewport.scrollLeft;
+      var idx = 0, best = Infinity;
+      slides.forEach(function (s, i) {
+        var d = Math.abs(s.offsetLeft - left);
+        if (d < best) { best = d; idx = i; }
+      });
+      return idx;
+    }
+    function go(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      viewport.scrollTo({ left: slides[i].offsetLeft, behavior: reduce ? "auto" : "smooth" });
+      update(i);
+    }
+    function update(i) {
+      if (typeof i !== "number") i = currentIndex();
+      dots.forEach(function (d, n) {
+        d.setAttribute("aria-current", n === i ? "true" : "false");
+      });
+      if (prev) prev.disabled = i === 0;
+      if (next) next.disabled = i === slides.length - 1;
+    }
+    if (prev) prev.addEventListener("click", function () { go(currentIndex() - 1); });
+    if (next) next.addEventListener("click", function () { go(currentIndex() + 1); });
+    dots.forEach(function (d, n) {
+      d.addEventListener("click", function () { go(n); });
+    });
+    viewport.addEventListener("scroll", function () { update(); }, { passive: true });
+    root.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(currentIndex() - 1); }
+      if (e.key === "ArrowRight") { e.preventDefault(); go(currentIndex() + 1); }
+    });
+    update(0);
+  });
+})();
+</script>
+</body>
+</html>
