@@ -1,0 +1,12 @@
+{
+  "name": "interview-app-polished",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node_modules/.bin/tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
